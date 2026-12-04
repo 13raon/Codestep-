@@ -1,0 +1,299 @@
+/* Reading and the in-quiz reference share the same lesson fragments. */
+.read33 {
+  width:min(100%, 842px);
+  margin-inline:auto;
+  padding:26px 24px 48px;
+  overflow-wrap:anywhere;
+}
+.read33>.spread,.ready33,.idebar33,#watch33,#pins33 {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.read33>.spread,.ready33,.idebar33 {justify-content:space-between}
+.read33>.spread .link {min-height:36px}
+.title33 {margin:25px 0 21px}
+.title33 small,.concept33>small,.example33>small {
+  display:block;
+  font-size:13px;
+  font-weight:700;
+  color:var(--deep);
+  letter-spacing:0;
+}
+.title33 h1 {margin-top:6px;font-size:clamp(24px,3vw,31px);text-wrap:balance}
+.concept33,.example33 {
+  min-width:0;
+  overflow-wrap:anywhere;
+  user-select:text;
+}
+.read33>article {
+  background:white;
+  border:1px solid var(--line);
+  padding:clamp(20px,3.5vw,32px);
+  border-radius:18px;
+  box-shadow:var(--shadow);
+  margin-bottom:16px;
+}
+.concept33 h2 {margin-top:8px;font-size:21px;line-height:1.45}
+.example33 h3 {font-size:16px;margin:20px 0 8px}
+.concept33 p,.example33 p {
+  font-size:16px;
+  font-weight:400;
+  color:#354c65;
+  line-height:1.85;
+  white-space:pre-line;
+  margin-top:10px;
+}
+.example33 pre,.find33 pre {
+  margin:13px 0 15px;
+  padding:18px 20px;
+  border-radius:12px;
+  background:#132239;
+  color:#e3f3fa;
+  font:400 15px/1.7 "DejaVu Sans Mono",Consolas,monospace;
+  letter-spacing:0;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  tab-size:4;
+  user-select:text;
+}
+.result33,.warn33,.connect33 {
+  padding:14px 17px;
+  border-radius:11px;
+  margin-top:16px;
+  font-size:15px;
+}
+.result33 {
+  display:flex;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:5px 16px;
+  background:#e9f8f4;
+  color:#0a665e;
+}
+.result33 span {
+  min-width:0;
+  white-space:pre-wrap;
+  color:#163e42;
+  font:400 15px/1.6 "DejaVu Sans Mono",Consolas,monospace;
+  letter-spacing:0;
+}
+.warn33 {background:#fff5e5;color:#915313}
+.connect33 {background:#eef4fb;color:#315978}
+.warn33 p,.connect33 p {margin-top:4px;font-size:15px}
+.example33 details {border-top:1px solid var(--line);padding-top:16px;margin-top:19px}
+.example33 summary {color:var(--deep);font-weight:700;font-size:15px;cursor:pointer}
+.read33 .think31 {margin:21px 0}
+.ready33 {margin-top:22px;padding-top:18px;border-top:1px solid #d6e1eb}
+.ready33 small {font-size:14px;color:#526782}
+.ready33 .btn {min-height:48px}
+dialog:has(.concept33) {width:min(700px,94vw);max-height:90vh;overflow-y:auto}
+.dialogbody .concept33 {padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.dialogbody .example33 {margin-bottom:22px}
+.dialogbody .concept33 h2 {font-size:19px}
+
+/* File names are local to this unit. Keep all tabs reachable in a single strip. */
+.pad3 .bench>section,.history31 .bench>section {min-width:0;overflow-wrap:anywhere}
+.idebar33 {margin:13px 0;gap:6px 12px}
+.idebar33 .kit-tabs {
+  min-width:0;
+  flex:1 1 225px;
+  flex-wrap:nowrap;
+  justify-content:flex-start;
+  overflow-x:auto;
+  overscroll-behavior-inline:contain;
+  gap:6px;
+  padding:4px 1px;
+  margin:0;
+  scrollbar-width:thin;
+}
+.idebar33 .kit-tabs button {
+  flex:none;
+  max-width:260px;
+  font-size:13px;
+  padding:8px 12px;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  line-height:1.4;
+}
+.idebar33 .kit-tabs button:last-child {border-style:dashed;background:white;color:var(--deep);border-color:#8dbfb5}
+.idebar33 .kit-tabs button:last-child:hover {background:#eaf9f5}
+.idebar33 .link {min-height:36px;margin-left:auto;font-size:13px}
+.idebar33 .kit-tabs button:focus-visible,.bp33:focus-visible {outline-offset:-2px}
+.pad3 .jhint33 {font-size:13px;line-height:1.65;color:#53677e;margin:0 0 10px}
+#file33 {width:100%;margin:14px 0 20px}
+
+/* IDE33.jump uses a 23px row. Only the textarea sets the editor's height.
+   A clipped, absolutely positioned gutter follows its size even after resize. */
+.pad3 .edit33 {
+  --gutter:calc(5ch + 16px);
+  position:relative;
+  margin:12px 0 16px;
+  padding-left:var(--gutter);
+  border-radius:12px;
+  overflow:hidden;
+  background:#132239;
+  font:400 14px/23px "DejaVu Sans Mono",Consolas,monospace;
+  letter-spacing:0;
+}
+.pad3 .edit33:focus-within {box-shadow:0 0 0 3px #21bfa589}
+.pad3 .edit33 #gutter33,.pad3 .edit33 textarea.source {
+  display:block;
+  box-sizing:border-box;
+  margin:0;
+  border:0;
+  border-radius:0;
+  padding:15px 10px;
+  font:inherit;
+  line-height:23px;
+  letter-spacing:0;
+  word-spacing:0;
+  white-space:pre;
+  overflow-wrap:normal;
+  word-break:normal;
+  tab-size:4;
+  font-variant-ligatures:none;
+}
+.pad3 .edit33 #gutter33 {
+  position:absolute;
+  inset:0 auto 0 0;
+  width:var(--gutter);
+  padding-inline:6px 10px;
+  text-align:right;
+  background:#0f1c30;
+  color:#96aec5;
+  box-shadow:inset -1px 0 #2a4059;
+  overflow:hidden;
+  pointer-events:none;
+  user-select:none;
+}
+/* Extra scroll range when the editor has a non-overlay horizontal scrollbar. */
+#gutter33::after {content:"";display:block;height:32px}
+.pad3 .edit33 textarea.source {
+  width:100%;
+  min-width:0;
+  height:clamp(240px,43vh,580px);
+  min-height:180px;
+  resize:vertical;
+  overflow:auto;
+  outline:none;
+  background:transparent;
+  color:#e3f3fa;
+  caret-color:var(--mint);
+  color-scheme:dark;
+}
+.pad3 .edit33 .source::placeholder {color:#8fa5bf;opacity:1}
+.pad3 #pad-result {margin:15px 0 9px;white-space:pre-wrap;overflow-wrap:anywhere}
+.pad3 .spread .row {flex-wrap:wrap;gap:8px}
+#checks33:not(:empty) {margin-top:12px;font-size:14px;line-height:1.6;color:#455f7b;overflow-wrap:anywhere}
+.find33 {
+  display:block;
+  width:100%;
+  margin-top:8px;
+  text-align:left;
+  background:#f0f5fb;
+  border:1px solid #dce6f0;
+  border-radius:11px;
+  padding:13px 15px;
+  color:#38526d;
+  font-size:14px;
+  line-height:1.65;
+  font-weight:400;
+  overflow-wrap:anywhere;
+}
+.find33 b {color:#174967}
+.find33:hover {border-color:#64bcae;background:#f1fcf9}
+.pad3 .find33 pre {font-size:13px;padding:10px 12px;margin:9px 0 0}
+
+/* Execution history, breakpoints and watched values. */
+.kit-tabs.db33 {margin:14px 0 8px;gap:6px}
+.db33 button {min-height:37px;font-size:13px}
+.db33 #play33 {min-width:94px;background:var(--green);border-color:var(--green);color:white}
+.db33 #play33:hover {background:var(--deep)}
+#marks33 {display:block;line-height:1.65;color:#596e88;overflow-wrap:anywhere}
+.history31 .lines31 div {padding:3px 13px 3px 7px;gap:10px}
+.history31 .lines31 code {padding:3px 0;min-width:0;letter-spacing:0}
+.lines31 .bp33 {
+  flex:none;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:6px;
+  min-width:51px;
+  padding:3px 6px;
+  border-radius:6px;
+  color:#adc3d8;
+  font:400 13px/22px "DejaVu Sans Mono",Consolas,monospace;
+  letter-spacing:0;
+  user-select:none;
+}
+.lines31 .bp33::before {content:"";width:9px;height:9px;border-radius:50%;border:1px solid transparent;box-sizing:border-box}
+.lines31 .bp33:hover,.lines31 .bp33:focus-visible {background:#ffffff18;color:white}
+.lines31 .bp33:hover::before,.lines31 .bp33:focus-visible::before {border-color:#ff9f90}
+.lines31 .bp33[aria-pressed=true] {color:#fff2f0;background:#743e48}
+.lines31 .bp33[aria-pressed=true]::before {background:#ff9485}
+.lines31 .at .bp33 {color:white}
+.history31 #scope33 {margin:12px 0;font-size:14px;font-weight:700;color:#13695f;white-space:pre-wrap}
+#watch33 {gap:7px}
+#watch33 select,#watch33 button,#pins33 button {
+  font:500 14px/1.5 var(--font);
+  color:#284765;
+  padding:8px 11px;
+  border:1px solid #cfdeeb;
+  background:white;
+  border-radius:9px;
+}
+#watch33 select {flex:1 1 96px;min-width:0;max-width:100%}
+#watch33 button {font-weight:700;background:#eaf1f8}
+#pins33:not(:empty) {margin:12px 0;gap:6px}
+#pins33 button {max-width:100%;overflow-wrap:anywhere;white-space:pre-wrap;color:var(--deep);background:#e7f7f2;border-color:#c1e8dd;font:13px/1.55 monospace}
+#pins33 button:hover {border-color:#86bfb4}
+.history31 #vars31 {margin-top:15px;overflow-x:auto}
+.history31 .spread {flex-wrap:wrap;gap:8px}
+
+/* Seven course selectors, including the foundation track and Java. */
+footer.langs {gap:clamp(4px,1vw,17px);padding-inline:12px}
+footer.langs button {flex:0 1 auto;min-width:0;white-space:nowrap;padding-inline:clamp(8px,1vw,16px)}
+footer.langs button svg {flex:none}
+@media(max-width:1200px) {
+  footer.langs {gap:4px}
+  footer.langs button {font-size:14px;padding-inline:8px;gap:6px}
+}
+@media(max-width:940px) {
+  footer.langs {padding:5px 8px}
+  footer.langs button {flex:1 1 auto;flex-direction:column;font-size:13px;gap:3px;padding:5px 3px}
+  footer.langs button svg {width:23px;height:23px}
+}
+@media(max-width:720px) {
+  footer.langs {padding-inline:5px;gap:2px}
+  footer.langs button {font-size:12px;padding-inline:2px}
+  .read33 {padding:16px 15px 32px}
+  .title33 {margin:16px 0}
+  .concept33 h2 {font-size:19px}
+  .example33 pre {padding:15px;font-size:14px}
+  .read33>article {border-radius:14px;padding:18px}
+  .ready33 .btn {width:100%}
+  .history31 .bench>section,.pad3 .bench>section {padding:15px}
+  .history31 .bench,.pad3 .bench {margin-top:14px}
+  .idebar33 .kit-tabs {flex-basis:100%}
+  .idebar33 .link {min-height:30px}
+  .pad3 .edit33 {--gutter:calc(5ch + 10px);font-size:13px}
+  .pad3 .edit33 #gutter33 {padding-inline:3px 7px}
+  .pad3 .edit33 textarea.source {padding-inline:8px}
+}
+@media(max-width:520px) {
+  :root {--bottom:102px}
+  footer.langs {display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;padding:5px 6px}
+  footer.langs button {grid-column:span 3;height:44px;flex-direction:column;gap:1px;line-height:1.25;font-size:11px;letter-spacing:-.035em;padding:2px 0}
+  footer.langs button:nth-child(n+5) {grid-column:span 4}
+  footer.langs button svg {width:20px;height:20px}
+  .read33 .spread small {font-size:12px}
+  .read33>article {padding:16px}
+  .read33 .result33 {align-items:start;flex-direction:column}
+  .pad3 .spread .row .btn {padding-inline:12px;font-size:14px}
+  .history31 .lines31 div {gap:6px}
+  .lines31 .bp33 {min-width:42px;padding-inline:4px}
+  dialog:has(.concept33) {padding:18px}
+}

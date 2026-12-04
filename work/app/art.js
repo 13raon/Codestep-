@@ -1,0 +1,21 @@
+const art={
+ home:'<path fill="#ffbd38" d="M6 18h28v14q0 5-5 5H11q-5 0-5-5Z"/><path fill="#ff5757" d="M3 16 17 4q3-3 6 0l14 12q4 6-3 6L20 11 6 22q-7 0-3-6"/><rect x="15" y="24" width="10" height="13" rx="3" fill="#ad5c39"/>',
+ book:'<rect x="6" y="4" width="28" height="33" rx="5" fill="#167bc7"/><rect x="8" y="27" width="25" height="7" rx="3" fill="white"/><rect x="5" y="3" width="30" height="26" rx="4" fill="#23b4fa"/><path d="M11 4v24" stroke="#79dcff" stroke-width="3"/><path stroke="white" stroke-linecap="round" stroke-width="3" d="M17 11h11m-11 6h7"/>',
+ trophy:'<path d="M12 9H4q0 15 13 15M28 9h8q0 15-13 15" fill="none" stroke="#f69b0d" stroke-width="4"/><path fill="#ffb400" d="M17 22h6v10h-6z"/><path fill="#ffcf19" d="M9 5h22q0 22-11 22T9 5"/><path stroke="#ffea79" stroke-width="4" stroke-linecap="round" d="m14 10 1 7"/><rect x="10" y="31" width="20" height="6" rx="3" fill="#f79f08"/>',
+ user:'<circle cx="20" cy="20" r="18" fill="#ceadff"/><circle cx="20" cy="15" r="8" fill="#9056df"/><path fill="#9056df" d="M7 32q3-10 13-10t13 10a18 18 0 0 1-26 0"/>',
+ gear:'<g stroke="#a6b5c0" fill="none" stroke-width="6"><circle cx="20" cy="20" r="11"/><path d="M20 2v6m0 24v6M2 20h6m24 0h6M7 7l5 5m16 16 5 5M7 33l5-5m16-16 5-5"/></g>',
+ fire:'<path fill="#ff890a" d="M20 1C15 13 3 15 5 27c3 16 29 16 31-2 1-7-3-13-7-16q0 7-4 8Q27 7 20 1"/><path fill="#ffc928" d="M20 17q-13 11-5 18c10 7 19-6 10-13l-1 5Z"/>',
+ xp:'<path fill="#ffb100" d="M21 3q1-2 4-2h7q4 0 2 4l-9 12h8q4 0 1 4L15 39q-4 2-3-3l4-12H7q-4 0-2-4Z"/><path fill="#ffda22" d="M19 3h12L20 19h11L13 35l5-14H5Z"/>',
+ star:'<path fill="currentColor" d="M17 4Q20-2 23 4l4 8 9 1q7 1 2 6l-7 7 2 9q1 6-5 3l-8-5-8 5q-6 3-5-3l2-9-7-7q-5-5 2-6l9-1Z"/>',
+ lock:'<rect x="7" y="16" width="26" height="21" rx="5" fill="currentColor"/><path d="M12 18V12a8 8 0 0 1 16 0v6" fill="none" stroke="currentColor" stroke-width="5"/><path d="M20 25v5" stroke="#e6e8e9" stroke-width="4" stroke-linecap="round"/>',
+ check:'<path d="m7 20 9 9 17-18" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>',
+ guide:'<g fill="none" stroke="currentColor" stroke-width="3.3" stroke-linejoin="round"><path d="M20 10Q13 5 3 7v25q9-2 17 3 8-5 17-3V7q-10-2-17 3v25"/></g>',
+ target:'<circle cx="19" cy="22" r="17" fill="#ff5c66"/><circle cx="19" cy="22" r="11.5" fill="white"/><circle cx="19" cy="22" r="6.5" fill="#ff5c66"/><path d="m19 22 13-14" stroke="#3978ab" stroke-width="3.5" stroke-linecap="round"/><path d="m27 13 1-7 6-5 1 5 5 1-6 6" fill="#22b5ef"/>',
+ chest:'<rect x="3" y="10" width="34" height="27" rx="5" fill="#b26d2c"/><rect x="3" y="7" width="34" height="26" rx="5" fill="#ffb600"/><path d="M9 9h22v22H9Z" fill="#ff7946"/><path d="M3 19h34" stroke="#ad552c" stroke-width="4"/><path d="M3 16h34" stroke="#ffdf45" stroke-width="4"/><rect x="15" y="14" width="10" height="12" rx="3" fill="#ffea5e"/><path stroke="#9b5a15" stroke-width="3" d="M20 18v5"/>',
+ py:'<path fill="#3479ac" d="M19 2q-9 0-9 5v5h10v2H7q-6 0-6 9t6 8h3v-5q0-7 7-7h8q5 0 5-6V7q0-5-11-5"/><path fill="#ffce31" d="M21 38q9 0 9-5v-5H20v-2h13q6 0 6-9t-6-8h-1v5q0 7-7 7h-9q-4 0-4 6v6q0 5 9 5"/><g fill="white"><circle cx="15" cy="7" r="2"/><circle cx="25" cy="33" r="2"/></g>',
+ cpp:'<path fill="#579ee1" d="M20 0 38 10v20L20 40 2 30V10Z"/><path fill="#1264ad" d="M2 30 38 10v20L20 40Z"/><path fill="none" stroke="white" stroke-width="5" d="M24 13a9 9 0 1 0 0 14"/><path stroke="white" stroke-width="1.7" d="M22 20h7m-3.5-3.5v7m4-3.5h7M33 16.5v7"/>',
+ js:'<rect x="2" y="2" width="36" height="36" rx="6" fill="#ffdb32"/><text x="35" y="32" font-family="Arial" font-weight="900" font-size="20" text-anchor="end" fill="#302d21">JS</text>',
+ ts:'<rect x="2" y="2" width="36" height="36" rx="6" fill="#327acc"/><text x="35" y="32" font-family="Arial" font-weight="900" font-size="20" text-anchor="end" fill="white">TS</text>'
+}
+const icon=(name,n=28)=>'<svg aria-hidden="true" width="'+n+'" height="'+n+'" viewBox="0 0 40 40">'+art[name]+'</svg>'
+art.code='<rect x="2" y="5" width="36" height="30" rx="7" fill="#9761ef"/><path d="m12 15-5 5 5 5m16-10 5 5-5 5m-6-13-5 16" stroke="#fff" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';
