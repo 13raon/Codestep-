@@ -1,0 +1,22 @@
+.path-tools{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}
+.path-tools .btn{flex:1;white-space:nowrap;min-width:0;margin:0;font-size:14px;padding:10px 7px}
+.banner+.master-strip,.os-shortcuts+.master-strip,.middle>.master-strip{margin-top:16px}
+.path-study{border:1px solid #cbe6de;background:#eff9f6;border-radius:13px;margin-top:16px;padding:16px}
+.path-study b,.path-study summary{color:#106d61;font-size:14px;cursor:pointer}
+.path-study pre{font-size:14px;margin:12px 0;padding:14px}
+.path-study details p{white-space:pre-wrap}
+#path-results .here{border:2px solid #148875;background:#eef9f6}
+#path-results h3{margin:13px 0 5px}
+#path-results .listbtn small{white-space:normal;line-height:1.5}
+#path-results .listbtn div{min-width:0;overflow-wrap:anywhere}
+#path-results .listbtn>small{white-space:nowrap}
+.pad3 #pad-in{width:100%;padding:13px;border-radius:10px;min-height:94px;border:1px solid #bbcddc;resize:vertical;font:14px/1.5 monospace}
+.pad3 .source{height:clamp(220px,40vh,550px)}
+.pad3 summary{cursor:pointer;font-weight:700;font-size:14px;color:#137363}
+.pad3 #pad-result{max-height:250px;overflow:auto}
+.bench p{white-space:pre-wrap}
+.quiz .answers .choice{overflow-wrap:anywhere}
+.foot .feedback{max-height:27vh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.langs button{flex-shrink:1;min-width:0}
+@media(max-width:1050px){.langs button{padding-inline:6px;font-size:13px;gap:4px}.langs{gap:4px}}
+@media(max-width:795px){.langs button{font-size:12px;padding-inline:2px}.langs{gap:2px}.path-tools .btn{font-size:13px}}

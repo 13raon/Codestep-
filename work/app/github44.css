@@ -1,0 +1,47 @@
+#folio42 .actions42 #github44{background:#273d35;color:#fffefa;border-color:#273d35}
+#modal:has(#gh44){width:min(630px,94vw)}
+#modal:has(#ghRaw44){width:min(800px,94vw)}
+#gh44{display:grid;gap:16px;line-height:1.6;color:var(--ink);font-size:14px;overflow-wrap:anywhere;grid-template-columns:minmax(0,1fr)}
+#gh44 p,#gh44 ol,#gh44 pre{margin:0}
+#gh44 p,#gh44 ol{word-break:keep-all}
+#gh44 ol{display:grid;gap:10px;padding-left:22px}
+#gh44 button,#gh44 select{border-radius:9px;padding:10px 14px;background:white;border:1px solid #bdcec2;color:var(--pine);font:600 14px/1.45 var(--font)}
+#gh44 button.primary44{background:var(--pine);color:white;border-color:var(--pine)}
+#gh44 button:disabled{opacity:.5;cursor:default}
+#gh44 button:hover:enabled{box-shadow:0 0 0 2px #86af9777}
+#gh44 #ghGuide44,#gh44 #ghLast44{padding:4px 0;border:0;background:none;text-decoration:underline;text-underline-offset:3px;justify-self:start}
+#gh44 label,#gh44 summary{font-weight:650}
+#gh44 select{display:block;width:100%;min-width:0;margin-top:7px;text-overflow:ellipsis;color:var(--ink);font-weight:450}
+#gh44 summary{cursor:pointer;color:var(--pine)}
+#gh44 details[open] summary{margin-bottom:12px}
+#gh44 details{padding:16px;background:#f4f4ed;border-radius:10px}
+#gh44 code,#gh44 pre{font:13px/1.65 'DejaVu Sans Mono',monospace;letter-spacing:0;white-space:pre-wrap;user-select:text;display:block;padding:12px;border-radius:8px;background:#20362f;color:#fffefa}
+#gh44 code{margin-top:6px}
+#gh44 pre{height:clamp(125px,24vh,290px);overflow:auto}
+#gh44 .ghConsent44{display:flex;align-items:flex-start;gap:9px;cursor:pointer}
+#ghCheck44{accent-color:var(--pine);width:17px;height:17px;flex:none;margin:3px 0 0}
+.ghBar44{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.ghBar44 strong{font-size:16px}
+.ghWarn44,.ghNote44{padding:12px 16px;border-radius:10px}
+.ghNote44{background:#e4f0e3;color:#234e35}
+.ghWarn44{background:#fff0cf;color:#784519}
+#ghLink44:empty{display:none}
+#gh44 .ghSteps441{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:12px 0 15px}
+#gh44 .ghSteps441 button{padding:8px 2px;font-size:13px;word-break:keep-all}
+#gh44 .ghSteps441 [aria-pressed=true]{color:#fff;background:var(--pine);border-color:var(--pine)}
+#ghBody441{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+#ghBody441 ol{gap:5px}
+#gh44 .ghCmd441{display:flex;align-items:center;gap:10px;background:#20362f;border-radius:9px;padding:9px 10px 9px 13px}
+#gh44 #ghCode441{min-width:0;flex:1;margin:0;padding:0;overflow-wrap:anywhere;user-select:all}
+#gh44 #ghCopy441{flex:none;color:#fff;background:#335649;border:1px solid #658377;padding:5px 10px;font-size:13px}
+#ghCopied441{color:var(--pine);font-size:13px}
+#ghCopied441:empty{display:none}
+.ghNext441{text-align:right}
+#gh44 #ghNext441{padding:7px 11px}
+@media(max-width:480px){#gh44 #ghSteps441{padding:11px}#gh44 .ghCmd441{flex-wrap:wrap}#gh44 #ghCode441{font-size:12px}}
+#gh44 .draft47{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+#gh44 .draft47 :is(input,textarea){display:block;width:100%;min-width:0;border:1px solid #bdcec2;background:#fff;border-radius:9px;padding:9px 12px;color:var(--ink);font:400 14px/1.55 var(--font);resize:vertical}
+#gh44 .draft47 textarea{font-family:'DejaVu Sans Mono',Consolas,monospace;letter-spacing:0}
+#gh44 .draft47 button{padding:5px 10px;font-size:13px}
+#ghCopyStatus47{font-size:13px;color:var(--pine)}
+#ghCopyStatus47:empty{display:none}

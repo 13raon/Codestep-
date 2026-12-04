@@ -1,0 +1,40 @@
+button.term34 {
+ display:inline;vertical-align:baseline;padding:0;margin:0;letter-spacing:inherit;
+ color:var(--deep);font:inherit;font-weight:600;text-align:inherit;
+ text-decoration:underline dotted #419b91;text-underline-offset:.2em;
+ white-space:normal;word-break:inherit;overflow-wrap:anywhere;user-select:text
+}
+button.term34:hover,button.term34:focus-visible {background:#dff5ef;border-radius:3px;text-decoration:underline}
+#dictionary34 {width:min(520px,94vw);padding:clamp(16px,4vw,26px);overflow-wrap:anywhere;max-height:91vh;overscroll-behavior:contain}
+#dictionary34 h2 {font-size:21px}
+#dictionary34 .x {height:34px;width:34px;color:#51667e}
+#dictionary34 input,#dictionary34 select,#dictionary34 .fav34 {
+ border:1px solid #ccd9e3;border-radius:10px;padding:10px 12px;
+ font:500 15px/1.45 var(--font);background:white;color:var(--text);min-width:0
+}
+#dictionary34 input {width:100%;background:var(--paper);margin:16px 0 10px}
+#dictionary34 select {flex:1}
+#dictionary34 .fav34 {font-weight:600;font-size:14px;white-space:nowrap;color:var(--deep)}
+#dictionary34 .fav34[aria-pressed=true] {background:#e2f5f0;border-color:#99d1c6}
+#dictionary34 .dict-filters34 {display:flex;gap:8px}
+#dictionary34 small {display:block;color:#556a82;font-size:13px;font-weight:500;letter-spacing:0}
+#dictionary34 [role=status] {margin:15px 0 6px}
+#dictionary34 button:focus-visible,#dictionary34 input:focus-visible,#dictionary34 select:focus-visible,.term34:focus-visible {outline:2px solid #087c70;outline-offset:1px}
+.dict-results34 {height:min(44vh,440px);overflow:auto;overscroll-behavior:contain;border-top:1px solid var(--line)}
+.dict-results34 button {display:flex;width:100%;align-items:center;justify-content:space-between;gap:10px;text-align:left;padding:11px 10px;border-bottom:1px solid var(--line)}
+.dict-results34 button:hover,.dict-results34 button:focus-visible {background:#ebf8f5}
+#dictionary34 .dict-results34 button:focus-visible {outline-offset:-2px}
+.dict-results34 button>span+span {font-size:23px;color:var(--deep)}
+.dict-results34 b {font-size:16px}
+.dict-results34 p {padding:24px 8px;color:#526782}
+.dict-detail34 {margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.dict-detail34 h3 {margin:8px 0 4px;font-size:25px;line-height:1.35;outline:none}
+.dict-detail34 p {font-size:16px;line-height:1.75;margin:17px 0;font-weight:400;color:#304761;user-select:text}
+.case34 {border-radius:12px;padding:15px 17px;background:#edf8f6}
+.case34 b {font-size:14px;color:var(--deep)}
+.case34 p {margin:4px 0 0}
+.dict-detail34 .link {margin-top:16px;min-height:36px}
+@media(max-width:440px) {
+ #dictionary34 .fav34,#dictionary34 select {font-size:13px;padding:9px 7px}
+ .dict-detail34 h3 {font-size:22px}
+}

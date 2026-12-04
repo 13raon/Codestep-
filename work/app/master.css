@@ -1,0 +1,30 @@
+.master-strip{width:100%;padding:12px 15px;background:#e4f6f0;color:#126555;border:1px solid #c2e5dc;border-radius:13px;margin:0 0 15px;gap:8px;text-align:left}
+.master-strip small{font-size:12px;text-align:right;color:#24665c}
+.master-strip .row{gap:7px;flex-shrink:0;font-size:15px}
+.master-hub{padding-bottom:60px}
+.master-hub h2{font-size:18px;margin:16px 0 0}
+.master-hub .link,.master-log .link{align-self:flex-start}
+.master-hero{background:#142941;color:#fff;border-radius:18px;padding:24px}
+.master-hero h1{color:white;font-size:26px;margin:7px 0}
+.master-hero small{color:#66e6cc;font-weight:bold}
+.master-hero p{color:#d6e3ef;font-size:14px;line-height:1.65}
+.master-counts{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:20px}
+.master-counts div{font-size:12px;color:#acbfd3}
+.master-counts b{display:block;font-size:18px;color:white;margin-top:4px}
+.master-hub .card .master-lock{color:#95612a;font-size:13px}
+.master-work li{font-size:15px;color:#365069;margin:12px 0;line-height:1.6}
+.master-work summary{color:#08786b;padding-top:16px;cursor:pointer}
+.master-work ol{padding-inline-start:20px}
+.master-work .source{height:clamp(260px,49vh,630px)}
+.master-log label{display:block;margin:20px 0;font-size:15px;line-height:1.6}
+.master-log textarea{display:block;resize:vertical;border:1px solid #c9d4e0;color:#153651;background:#f7fafc;width:100%;min-height:95px;margin-top:9px;border-radius:10px;padding:12px;font:inherit}
+.quiz .choice{line-height:1.52}
+.quiz .choice:has(span){min-width:0}
+@media(max-width:900px){.master-strip{flex-wrap:wrap}.master-work .controls{flex-wrap:wrap;gap:10px}}
+.master-mini{background:#e9f6f2;border-radius:13px;padding:16px 18px;margin-top:12px}
+.master-mini small,.master-mini summary{color:#10695e;font-size:13px;font-weight:700}
+.master-mini summary{cursor:pointer}
+.master-mini h3{font-size:16px;line-height:1.6;margin:8px 0}
+.master-mini label{display:block;font-size:13px;margin:13px 0 5px}
+.master-mini textarea{margin-top:6px;border-radius:9px;width:100%;border:1px solid #bfdbd5;background:white;color:#1e3749;font:inherit;min-height:85px;padding:10px;resize:vertical}
+.master-mini h3,.master-mini p{white-space:pre-wrap;overflow-wrap:anywhere}

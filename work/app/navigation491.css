@@ -1,0 +1,44 @@
+.primary491 .nav:not(:last-child):before{display:none}
+.primary491 .nav>svg{display:block;width:20px;height:20px;flex:none}
+.primary491 .nav[aria-label="실습"]{margin-top:0}
+.primary491 .nav[aria-label="실습"]:after{display:none}
+@media(min-width:1091px){
+ .primary491 .nav[aria-label="학습 관리"]{margin-top:24px}
+ .primary491 .nav[aria-label="학습 관리"]:after{display:block;content:"";position:absolute;top:-14px;left:10px;right:10px;height:1px;width:auto;background:#d8dbd1}
+}
+main.practice-home:has(.hub491){display:block;padding:clamp(30px,5vh,58px) clamp(20px,4vw,64px)}
+main.practice-home:has(.hub491) .middle{width:100%;max-width:1060px;margin:auto}
+.hub491 h1{font-size:32px;letter-spacing:-.05em;line-height:1.25;margin:0 0 26px}
+.hub491 h2{font-size:17px;margin:0 0 12px;letter-spacing:-.035em}
+.hub491 section+section{margin-top:26px}
+.courses491,.routes491{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.routes491{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.course491,.route491{width:100%;min-width:0;display:flex;align-items:center;text-align:left;gap:15px;padding:18px 20px;background:#fffefa;border:1px solid var(--line);border-radius:15px;color:var(--ink);transition:background .15s,border-color .15s}
+.course491{flex-direction:column;align-items:stretch;gap:10px;padding:14px 18px}
+.course491:hover,.route491:hover{border-color:#76a794;background:#f3f9f3}
+.title491,.meta491{display:flex;align-items:center;gap:12px}
+.title491 svg{width:34px;height:34px;flex:none;color:var(--pine)}
+.title491 strong,.route491 strong{font-size:18px;font-weight:700;letter-spacing:-.035em}
+.title491>span:last-child,.route491>span:last-child{margin-left:auto;font-size:24px;color:#718579}
+.meta491{justify-content:space-between;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.course491 .meter{height:5px;margin:0;background:#e7ebe3;border-radius:6px}
+.route491{min-height:116px}
+.route491 small{display:block;color:var(--muted);margin-top:5px;line-height:1.55;word-break:keep-all;font-size:14px}
+.glyph491{display:grid;place-items:center;color:var(--pine);background:var(--leaf);border-radius:13px;flex:none;width:46px;height:46px}
+.practice-picker .route491{margin:0 0 18px;min-height:0;padding:12px 16px}
+.practice-picker .route491 strong{font-size:16px}
+.practice-picker .route491 small{display:inline;margin-left:14px}
+.practice-picker .glyph491{height:34px;width:34px;border-radius:9px}
+@media(max-width:950px){.courses491{grid-template-columns:repeat(2,minmax(0,1fr))}.routes491{grid-template-columns:1fr}.practice-picker .route491 small{display:none}}
+@media(max-width:580px){
+ .primary491{display:flex;overflow-x:auto;align-items:center;justify-content:space-evenly}
+ .primary491 .nav,.primary491 .nav:last-child{padding:10px 7px;margin:0}
+ main.practice-home:has(.hub491){padding:82px 15px 28px}
+ .hub491 h1{font-size:26px;margin-bottom:18px}
+ .course491{padding:12px;gap:9px}.title491{gap:6px}.title491 strong{font-size:15px}.title491 svg{width:23px;height:23px}
+ .meta491{gap:4px;font-size:11px}.title491>span:last-child{display:none}
+ .courses491{grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:9px}
+}
+@media(min-width:1190px){
+ .courses491:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}
+}
