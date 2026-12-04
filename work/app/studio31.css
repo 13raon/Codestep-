@@ -1,0 +1,84 @@
+.tools31,.kit-tabs,.git31{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tools31{margin:0 0 13px}
+.tools31 button,.kit-tabs button{background:#e8eef6;color:#365475;border:1px solid #dae5ef;border-radius:10px;font-size:14px;padding:9px 11px;transition:background .12s}
+.tools31 button{flex:auto}
+.tools31 button:hover,.kit-tabs button:hover,.kit-tabs button[aria-pressed=true]{background:#14695e;border-color:#14695e;color:white}
+.tools31 button b{display:inline-block;padding:0 4px;border-radius:6px;background:white;color:#0e6859}
+.git31{margin:15px 0}
+.git31 input[type=search],.git31 select,.algo31 input{padding:10px 12px;border-radius:9px;border:1px solid #c9d9e6;background:white;font:inherit;font-size:14px;min-width:0;color:#223954}
+.git31 input[type=search]{flex:1;min-width:180px}
+.git31 label,.field31 label{display:flex;align-items:center;gap:9px;font-size:14px;color:#315069}
+.git31 input[type=checkbox],.field31 input{accent-color:#087868;width:17px;height:17px;flex-shrink:0}
+.os-menu:has(button:nth-child(30)){max-height:60vh;overflow:auto;position:relative}
+.review31{margin-bottom:14px}
+.kit31 h3{font-size:17px}
+.field31 label{padding:12px 0;line-height:1.6;align-items:flex-start;border-top:1px solid #e6edf3}
+.field31 label input{margin-top:3px}
+.kit-tabs{margin:15px 0}
+.kit-tabs button{overflow-wrap:anywhere}
+#kit-preview{max-height:60vh;overflow:auto;margin-bottom:0;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+#kit-status{color:#0b7868;overflow-wrap:anywhere;user-select:text}
+.history31 .bench{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.lines31{position:relative;margin:16px 0;padding:12px 0;max-height:62vh;background:#132239;border-radius:13px;overflow:auto}
+.lines31 div{display:flex;align-items:flex-start;padding:6px 13px;gap:14px;color:#e6f2fa;cursor:pointer}
+.lines31 div:hover{background:#263f60}.lines31 .at,.lines31 .at:hover{background:#146358}
+.lines31 code{font:14px/1.55 monospace;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4}
+.lines31 small{color:#9bb3cb;font:13px/1.7 monospace;min-width:24px;text-align:right}
+#vars31{min-height:135px;max-height:37vh;overflow:auto;margin:18px 0}
+#vars31 table{border-collapse:collapse;width:100%;table-layout:fixed;font:14px/1.6 monospace}
+#vars31 td,#vars31 th{text-align:left;padding:10px;border-bottom:1px solid #deebf4;vertical-align:top;overflow-wrap:anywhere;white-space:pre-wrap}
+#vars31 th{background:#edf4f9;color:#415c75}
+#vars31 .changed{background:#d7f7eb;color:#086854;font-weight:bold}
+#time31{width:100%;margin:14px 0;accent-color:#087b6c}
+.history31 .bench pre{max-height:200px;overflow:auto}
+.algo31 h1{margin:16px 0 20px}
+.algo31 .bench h2{margin:16px 0 8px}
+.algo31 label{display:block;font-size:14px;color:#385875;margin-top:18px}
+.algo31 label input{display:block;width:100%;margin-top:8px}
+.algo31 #quiz31{display:flex;gap:8px;margin:10px 0}
+.algo31 #quiz31 input{flex:1}
+.algo31 .sideNote{margin-top:18px}
+.cells31{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:135px;padding:18px 14px;background:#132239;border-radius:15px;margin:16px 0;color:#c4d7ee}
+.cells31 div{text-align:center;width:44px}.cells31 b{display:block;color:#eff8ff;font:700 18px/42px monospace;background:#2b435f;border-radius:8px;margin-top:6px}
+.cells31 small{color:#a7bbd3}.cells31 .lit b{background:#7ce6c7;color:#0a4a44}
+#meta31,#answer31{color:#0a7467;font-weight:700;font-size:14px}
+#why31{min-height:85px;padding:14px;background:#eef7f5;border-radius:12px;margin:14px 0}
+.algo31 hr{border:none;border-top:1px solid #dfe9f1;margin:22px 0}
+.algo31 h3{margin:10px 0}
+.pad3 .spread{gap:8px;flex-wrap:wrap}
+@media(max-width:860px){.history31 .bench{display:block}.os-menu:has(button:nth-child(30)){max-height:155px}.tools31 button{font-size:13px;padding:8px}.field31 .bench,.algo31 .bench{display:block}}
+.road31{max-width:1100px;margin:auto;padding:30px 32px 64px;line-height:1.6;color:#203856;overflow-wrap:anywhere}
+.road31 h1{font-size:27px;line-height:1.38;margin:19px 0}
+.road31 h2{font-size:21px}
+.road31 h3{margin:19px 0 10px;font-size:17px}
+.road31 small{font-size:13px;color:#52708c;font-weight:700}
+.road31 p{line-height:1.75;white-space:pre-line;margin:12px 0}
+.road31 .kit-tabs{margin:16px 0;gap:7px}
+.road31 .kit-tabs .btn:not(.outline){background:#116c63;color:white}
+.roadGrid,.roadPair,.testpair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.roadGrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.roadTile,.roadBox,.roadTitle{border:1px solid #d3e0eb;border-radius:16px;padding:24px;background:white;text-align:left;min-width:0;margin-bottom:12px}
+.roadTitle{background:#143853;color:white;border:0;padding:25px 30px}
+.roadTitle small{color:#94dfd4}
+.roadTitle h1{margin:6px 0}
+.roadTitle .btn{margin-top:15px}
+.roadTile{padding:17px;color:#203856;margin:0;min-height:106px}
+.roadTile strong{display:block;margin-top:8px;font-size:17px}
+.roadTile.now,.roadTile:hover,.roadTile.ok{border-color:#177a6b;color:#116558;background:#e9f8f3}
+.roadBox details{background:#f0f5fa;margin:14px 0;border-radius:10px;padding:12px 15px}
+.roadBox summary{cursor:pointer;color:#315978;font-weight:700}
+.road31 pre{font:15px/1.65 monospace;white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;border-radius:10px;background:#132b41;color:#e5eef7;margin:14px 0}
+.roadBox label{display:block;font-weight:700;font-size:14px;margin-top:10px}
+.roadBox textarea{display:block;width:100%;height:98px;border:1px solid #c5d5e3;margin:6px 0 12px;border-radius:10px;resize:vertical;padding:12px;font:inherit;line-height:1.55;color:#18354a;background:#fafcff}
+.roadBox textarea.source{min-height:310px;height:37vh;font:15px/1.65 monospace;background:#132b41;color:white;tab-size:4}
+.roadBox .testpair{margin:0;gap:10px}
+.roadBox .testpair textarea{height:64px;margin-bottom:0}
+.roadBox .btn{height:auto;white-space:normal}
+.roadBox .stack .btn{text-align:left}
+@media(max-width:920px){.roadGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.roadPair{grid-template-columns:1fr}.road31{padding:20px}.roadBox{padding:18px}}
+@media(max-width:500px){.roadGrid,.testpair{grid-template-columns:1fr}}
+
+.think31{display:block;color:#23415b;font-size:15px;margin:14px 0;font-weight:700}
+.think31 textarea{width:100%;height:78px;margin-top:6px;padding:12px;color:#21405b;border:1px solid #cad9e6;background:#fff;border-radius:10px;font:inherit;font-weight:400;resize:vertical}
+.quiz .path-study{font-size:15px;margin-bottom:15px;overflow-wrap:anywhere}
+.road31 [hidden]{display:none!important}

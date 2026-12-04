@@ -1,0 +1,19 @@
+.server-reading{margin:14px 0;padding:12px 14px;border-radius:12px;background:#f2f6fa;font-size:14px}
+.server-reading summary{cursor:pointer;color:#087c70;font-weight:700}
+.server-reading pre{margin:12px 0 4px;padding:13px;font-size:13px}
+.server-reading>div{padding:13px 0 9px;border-bottom:1px solid #dfe6ef}
+.server-reading>div:last-child{border:0;padding-bottom:0}
+.server-reading code,.server-reading strong{display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+.server-reading code{color:#076f68;font-size:14px;margin-bottom:4px}
+.dialogbody .server-reading p{font-size:14px;margin:3px 0;color:#576c83}
+.os-shortcuts.server-tools{grid-template-columns:1.25fr 1fr 1fr}
+.server-tools .btn{padding:8px}
+#server-index .listbtn small:last-child{margin-top:6px;font-size:12px;color:#64768d}
+#server-index .listbtn small:first-child{color:#087c70}
+dialog:has(.server-notes),dialog:has(#server-index){width:min(660px,92vw)}
+.server-notes details{margin-bottom:12px;padding:14px;background:#f2f6fa;border-radius:10px}
+.server-notes summary{color:#087c70;cursor:pointer;font-weight:700}
+.server-notes pre{font-size:14px;padding:16px;line-height:1.6;overflow:auto;white-space:pre}
+.server-notes p{margin-top:10px}
+.practice-picker:has([data-pi=piServer]) .os-card{margin-top:14px;padding:15px 21px}
+@media(max-height:810px){.practice-picker:has([data-pi=piServer]) .practice-choice{aspect-ratio:1.32}.practice-picker:has([data-pi=piServer]) .practice-choice svg{max-width:56px}}

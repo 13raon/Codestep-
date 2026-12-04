@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 280 180" fill="none">
+ <defs>
+  <linearGradient id="step" x2=".7" y2="1">
+   <stop stop-color="#8f9bff"/><stop offset="1" stop-color="#586bc3"/>
+  </linearGradient>
+  <linearGradient id="side">
+   <stop stop-color="#47529b"/><stop offset="1" stop-color="#293b78"/>
+  </linearGradient>
+  <linearGradient id="edge">
+   <stop stop-color="#829fff"/><stop offset=".88" stop-color="#a2a8ff"/><stop offset="1" stop-color="#8285ee"/>
+  </linearGradient>
+  <linearGradient id="keyboard" x2=".4" y2="1">
+   <stop stop-color="#dce9ff"/><stop offset="1" stop-color="#94acff"/>
+  </linearGradient>
+  <linearGradient id="monitor" x2=".8" y2="1">
+   <stop stop-color="#122745"/><stop offset="1" stop-color="#203764"/>
+  </linearGradient>
+  <linearGradient id="aqua" x2="1" y2=".6"><stop stop-color="#afffee"/><stop offset="1" stop-color="#53e9c2"/></linearGradient>
+  <path id="spark" d="M0-7Q.8-.8 6 0Q.8.8 0 7Q-.8.8-6 0Q-.8-.8 0-7"/>
+  <g id="tile"><path d="M0-11 14-4 0 3-14-4Z" fill="#aaffeb"/><path d="M-14-4 0 3V17L-14 10Z" fill="#58e9c1"/><path d="M14-4 0 3V17L14 10Z" fill="#13afaa"/></g>
+ </defs>
+ <!-- The circuit traces follow the same axes as the plinth. -->
+ <g stroke="#5f78bd" stroke-width=".85" opacity=".6" stroke-linejoin="round">
+  <path d="m1 115 29-17 38 10M34 145l22-13 55 15-11 6 33 9M175 173l46-27 16 4 37-22M214 90l22-13 17 5 23-13M29 90l25-15 23 6"/>
+  <g fill="#6683ce"><circle cx="34" cy="145" r="2"/><circle cx="133" cy="162" r="1.8"/><circle cx="175" cy="173" r="1.8"/><circle cx="274" cy="128" r="1.8"/><circle cx="253" cy="82" r="1.7"/><circle cx="29" cy="90" r="1.5"/></g>
+ </g>
+ <path d="M21 129 94 90l150 36-76 48a12 12 0 0 1-9 1Z" fill="#0b1936" opacity=".7"/>
+ <!-- Two floating cut-stone steps -->
+ <path d="M28 119v8q0 3 5 4l126 33q6 1.5 11-1l63-37q4-2 4-6v-9L164 151Z" fill="url(#side)"/>
+ <path d="M164 154v10q3.5 0 6-1l63-37q4-2 4-6v-9Z" fill="#1e3772"/>
+ <path d="M31 116q-6 4 2 6l126 33q6 1.5 11-1l64-38q7-4-2-6L105 78q-5-1-10 1Z" fill="#596bbf" stroke="#7588e4"/>
+ <path d="M38 111v8q0 2 4 3l116 30q6 1.5 10-1l58-34q4-2 4-6v-6L161 140Z" fill="#23376b"/>
+ <path d="M30 109v7q0 3 5 4l124 32q6 1.5 11-1l61-36q4-2 4-6v-7L164 142Z" fill="url(#side)"/>
+ <path d="M164 144v8q3.5 0 6-1l61-36q4-2 4-6v-7Z" fill="#334b97"/>
+ <path d="M33 106q-6 4 2 6l124 32q6 1.5 11-1l62-37q7-4-2-6L106 69q-6-1.5-11 1Z" fill="url(#step)" stroke="#a3b1ff" stroke-width="1.3"/>
+ <path d="m54 109 41-26 122 29-46 28q-4 2-10 .5Z" fill="#2a407c" opacity=".65"/>
+ <path d="m38 122 53 14m78 20 29-17" stroke="#55edce" stroke-width="1.7" stroke-linecap="round"/>
+ <!-- Laptop extrusion and deck -->
+ <path d="M43 106v4q0 3 5 4l109 28q6 1.5 10-1l40-23q3-2 3-6v-5Z" fill="url(#edge)"/>
+ <path d="M161 139v4q4-.2 6-2l40-23q3-2 3-6v-5Z" fill="#596bc1"/>
+ <path d="m44 105 41-24q3-2 8-1l113 27q8 2.5 1 7l-40 23q-5 2.7-10 1L47 110q-6-2-3-5Z" fill="url(#keyboard)" stroke="#d6eaff" stroke-width="1.4"/>
+ <g transform="matrix(1 .25 -.86 .51 90 86)">
+  <rect x="-3" y="-4" width="110" height="35" rx="3" fill="#718ce1"/>
+  <g stroke="#273d77" stroke-width="5.1" stroke-dasharray="6 1.5">
+   <path d="M0 0h104M0 7h104M0 14h104M0 21h104"/>
+   <path d="M0 28h30m44 0h30M30 28h42" stroke-dasharray="8 2 8 2 8 2 42"/>
+  </g>
+  <rect x="37" y="34" width="34" height="10.5" rx="2" fill="#acbfff" stroke="#728dda" stroke-width="1.1"/>
+ </g>
+ <path d="m53 113 9 2.3" stroke="#475593" stroke-width="1.8" stroke-linecap="round"/>
+ <circle cx="67" cy="116.5" r="1.2" fill="#d7ffea"/>
+ <!-- Screen -->
+ <g transform="matrix(1 .25 -.13 1 92 6)">
+  <rect x="3" y="-1" width="128" height="78" rx="7" fill="#7487e1"/>
+  <path d="M129 7v63q0 7-5 8" stroke="#546bc5" stroke-width="3"/>
+  <rect width="128" height="78" rx="6" fill="#182e56" stroke="#b3bcff" stroke-width="1.5"/>
+  <rect x="4" y="4" width="120" height="69" rx="4" fill="url(#monitor)"/>
+  <path d="M4 13h120M17 14v59" stroke="#426092" stroke-width=".7"/>
+  <circle cx="9" cy="8.5" r="1.6" fill="#ff9eab"/><circle cx="14.5" cy="8.5" r="1.6" fill="#ffda89"/><circle cx="20" cy="8.5" r="1.6" fill="#66ebca"/>
+  <rect x="29" y="7" width="18" height="2.4" rx="1.2" fill="#506896"/>
+  <path d="M9 21h3m-3 7h3m-3 7h3m-3 7h3m-3 7h3m-3 7h3m-3 7h3" stroke="#6584b6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M24 21h17m-12 7h8m-8 7h17m-12 7h6m-11 7h11m-16 7h9m-9 7h21" stroke="#a19bff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M46 21h9M42 28h11M45 42h8m-15 14h13" stroke="#55d6c9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M33 35h-4m5 7h5m-5 7h8" stroke="#ffc27c" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="url(#aqua)" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"><path d="m75 32-12 10 12 10M101 32l12 10-12 10M94 25 82 59"/></g>
+  <rect x="53" y="61" width="2" height="5" fill="#e5f8ff"/>
+ </g>
+ <!-- Detached mini terminal panel -->
+ <g transform="matrix(1 -.28 0 1 28 42)">
+  <rect x="-3" y="-2" width="40" height="31" rx="6" fill="#126c7b"/>
+  <rect width="40" height="31" rx="6" fill="url(#aqua)" stroke="#bbffef" stroke-width="1.5"/>
+  <path d="m9 9 7 6-7 6m12 0h9" stroke="#18365c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <use xlink:href="#tile" transform="translate(237 102) scale(.88)"/>
+ <g transform="translate(237 84) scale(.88)">
+  <path d="M0-11 14-4 0 3-14-4Z" fill="#d5ccff"/><path d="M-14-4 0 3V17L-14 10Z" fill="#a294ff"/><path d="M14-4 0 3V17L14 10Z" fill="#706de4"/>
+ </g>
+ <g fill="#78f6d6"><use xlink:href="#spark" x="76" y="19"/><use xlink:href="#spark" x="244" y="45"/><circle cx="263" cy="94" r="2.6"/><circle cx="49" cy="85" r="2"/></g>
+ <g fill="#b5b4ff"><use xlink:href="#spark" x="16" y="81"/><use xlink:href="#spark" x="202" y="152"/><circle cx="190" cy="18" r="2.4"/></g>
+</svg>

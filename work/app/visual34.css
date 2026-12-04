@@ -1,0 +1,28 @@
+.vis34{user-select:text;overflow-wrap:anywhere;min-width:0}
+.vis34 .vtop34,.vis34 .vchoice34,.vis34 .vbtn34{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.vis34 .vtop34{justify-content:space-between}
+.vis34 .vtop34 small,.vis34 .vcount34{font-size:13px;color:var(--deep);font-weight:700}
+.vis34 h2{font-size:20px;line-height:1.45;margin:8px 0 16px;letter-spacing:-.025em}
+.vis34 button{font-size:14px;font-weight:700;line-height:1.4;color:#304964;padding:9px 16px;border-radius:10px;background:#fff;border:1px solid #cbd9e3;min-height:40px}
+.vis34 button:hover:not(:disabled){border-color:#15776d}
+.vis34 button:disabled{opacity:.4;cursor:default}
+.vis34 .vchoice34{margin-bottom:16px}
+.vis34 .vchoice34 button{font-size:13px;padding:6px 12px;min-height:34px;border-radius:18px}
+.vis34 .vchoice34 [aria-pressed=true]{background:#e8f7f3;color:#126258;border-color:#65b3a5}
+.vis34 .vcode34:not(:empty){background:#132239;border-radius:12px;padding:12px 0;margin-bottom:14px}
+.vis34 .vcode34 div{display:flex;padding:3px 10px 3px 0;align-items:baseline;box-shadow:inset 3px 0 transparent}
+.vis34 .vcode34 .current{background:#26465a;box-shadow:inset 3px 0 #62dfc0}
+.vis34 .vcode34 span{font:12px monospace;color:#aac1d5;text-align:center;flex:0 0 36px;user-select:none}
+.vis34 .vcode34 code{background:none;color:#e7f5ff;letter-spacing:0;white-space:pre-wrap;min-width:0;overflow-wrap:anywhere;font:14px/1.55 "DejaVu Sans Mono",Consolas,monospace;padding:0}
+.vis34 .vcells34{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:9px}
+.vis34 .vcells34>div{border:1px solid #d5e1eb;border-radius:12px;background:#f5f8fb;padding:13px 8px;text-align:center;transition:background .24s,border-color .24s}
+.vis34 .vcells34 .hot{background:#e3f7f1;border-color:#42a994}
+.vis34 .vcells34 span,.vis34 .vcells34 b{display:block;overflow-wrap:anywhere;line-height:1.5}
+.vis34 .vcells34 span{font-size:13px;color:#455e78}
+.vis34 .vcells34 b{margin-top:4px;font-size:16px;font-variant-numeric:tabular-nums;color:#173956}
+.vis34 .vcells34 .hot b{color:#086052}
+.vis34 .vwhy34{margin:14px 0 8px;min-height:3.4em;color:#344e68;font-size:15px;line-height:1.7}
+.vis34 input[type=range]{width:100%;display:block;margin:0 0 9px;cursor:pointer;height:30px;accent-color:#11756a;padding:0;border:none}
+.vis34 .vplay34{margin-right:auto;color:white;background:#0c7269;border-color:#0c7269;min-width:105px}
+@media(max-width:560px){.vis34 .vcells34{grid-auto-flow:row}.vis34 .vcells34>div{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:8px 12px;text-align:left}.vis34 .vcells34 b{margin:0;font-size:14px;text-align:right}.vis34 .vbtn34 button{padding:8px 10px;font-size:13px;min-width:0}.vis34 .vbtn34{gap:5px}.vis34 .vcode34 code{font-size:12px}.vis34 .vcode34 span{flex-basis:24px}.vis34 .vwhy34{min-height:5.1em}}
+@media(prefers-reduced-motion:reduce){.vis34 .vcells34>div{transition:none}}

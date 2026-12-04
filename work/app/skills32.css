@@ -1,0 +1,37 @@
+.s32,.s32box,.s32strip,.steps32{color:#1b3852}
+.s32strip{display:flex;align-items:stretch;background:#ebf5f6;border:1px solid #c8e4e2;border-radius:14px;margin:14px 0 10px;overflow:hidden}
+.s32strip button{padding:12px 14px;line-height:1.5;font-size:14px;color:#126e68;white-space:nowrap}
+.s32strip button:first-child{text-align:left;flex:1;min-width:0}
+.s32strip button+button{border-left:1px solid #c8e4e2}
+.s32strip button:hover{background:#d7eceb}
+.s32strip b,.s32strip small{display:block;overflow:hidden;text-overflow:ellipsis}
+.s32strip b{color:#173b55;font-size:16px}
+.s32strip small{font-size:12px;margin-bottom:3px}
+.s32{max-width:1080px;margin:auto;padding:32px 28px 70px;line-height:1.55}
+.s32 h1{font-size:28px;margin:20px 0 15px}
+.s32 h2{font-size:19px;margin:0}
+.s32 small,.s32week{color:#59718a;font-size:13px}
+.s32cols{display:grid;grid-template-columns:1.24fr 1fr;gap:16px;margin:16px 0}
+.s32box{border:1px solid #d7e3ed;background:white;border-radius:16px;padding:22px;min-width:0}
+.s32numbers,.s32week,.steps32{display:flex;gap:12px;margin:18px 0}
+.s32numbers div{flex:1;color:#4e647c;font-size:13px}
+.s32numbers b{display:block;font-size:21px;color:#126c66;margin-top:4px}
+.s32week{align-items:flex-end;gap:5px}
+.s32week div{text-align:center;flex:1}
+.s32week i{display:block;background:#229286;margin:6px auto;border-radius:5px;width:75%}
+.s32box summary{color:#086e65;font-weight:700;cursor:pointer}
+.s32box p{line-height:1.7}
+.s32row{display:grid;grid-template-columns:minmax(0,1fr) 18% 106px;align-items:center;gap:18px;border-top:1px solid #e0e7ef;padding:15px 2px}
+.s32row small{display:block;margin-top:4px}
+.s32row .meter{height:7px;margin-top:4px}
+.s32row button{text-align:right}
+.s32box select{max-width:48%;background:#f4f8fc;color:#28516c;border:1px solid #d5e1eb;border-radius:8px;font:inherit;font-size:14px;padding:8px}
+.s32box>.spread{margin-bottom:12px}
+.steps32 span{flex:1;text-align:center;background:#e5edf5;color:#526981;font-size:14px;font-weight:700;border-radius:10px;padding:12px 4px}
+.steps32 .selected{color:white;background:#126c66}
+.steps32 .done{background:#dbf4ee;color:#136c60}
+.exam32 .stack .btn{overflow-wrap:anywhere;white-space:pre-wrap}
+.exam32 .roadBox{overflow-wrap:anywhere}
+.exam32 .roadBox p{white-space:pre-wrap}
+.exam32>.spread{margin-bottom:15px}
+@media(max-width:820px){.s32cols{grid-template-columns:1fr}.s32{padding:18px}.s32box{padding:16px}.s32row{gap:10px;grid-template-columns:minmax(0,1fr) 18% 85px}.steps32{gap:5px}.s32strip button{padding:10px}.s32numbers{flex-wrap:wrap}.s32numbers div{min-width:70px}}

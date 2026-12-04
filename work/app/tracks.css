@@ -1,0 +1,37 @@
+.track-tabs{display:flex;gap:5px;background:#f2f4f5;border-radius:16px;margin-bottom:19px;padding:5px}
+.track-tabs button{flex:1;border-radius:12px;color:#787f89;display:flex;align-items:center;justify-content:center;gap:9px;padding:10px 4px}
+.track-tabs [aria-pressed=true]{background:white;color:#47aa00;box-shadow:0 2px 4px #26384420}
+.track-tabs button:nth-child(2)[aria-pressed=true]{color:#8550df}
+.banner.advanced-banner{background:#965ee8;box-shadow:0 5px #7243c8}
+.advanced-banner small{color:#efe4ff}
+.advanced-banner .guide{border-color:#7f4ed4;box-shadow:0 3px #7f4ed4}
+.advanced-banner~.map .node.active{background:#9a63ee;box-shadow:0 8px #7243c8}
+.advanced-banner~.map .bubble{color:#8650d6}
+.progress-label{margin:14px 0 4px;font-size:15px}
+.langs{gap:clamp(6px,1.4vw,22px);padding-inline:16px}
+.langs button{min-width:0;padding:10px clamp(7px,1vw,19px);gap:8px}
+@media(max-width:1150px){.langs button{font-size:16px;gap:6px;padding-inline:7px}}
+@media(max-width:955px){.langs button{flex-direction:column;font-size:14px;gap:2px;flex:1;padding:6px 2px}}
+@media(max-width:680px){.langs{gap:2px;padding-inline:5px}.langs button{font-size:12px}.track-tabs button{font-size:15px}}
+.practice-choice[data-lang=arduino]{grid-column:1/-1;aspect-ratio:auto;display:grid;grid-template-columns:65px 1fr auto;grid-template-rows:auto auto;gap:5px 16px;min-height:88px;padding:12px 24px;text-align:left;align-content:center}
+.practice-choice[data-lang=arduino] svg{grid-row:1/3;width:100%;max-height:60px}
+.practice-choice[data-lang=arduino] strong{margin:0;font-size:21px}
+.practice-choice[data-lang=arduino] .meter{grid-column:2/-1;margin:0;width:100%;height:10px}
+.practice-choice[data-lang=arduino] .practice-count{margin:0;font-size:14px}
+.practice-picker{width:min(100%,590px,max(365px,calc(100vh - 300px)))}
+.practice-grid{gap:clamp(14px,2.5vh,23px)}
+main.practice-home{padding-block:24px 32px}
+.board-intro,.board-sim{border-radius:17px;background:#e4f8f8;border:2px solid #a8e2e4;color:#10777d;padding:16px 18px}
+.board-intro{display:flex;align-items:center;gap:14px}
+.board-intro p,#board-result{margin-top:5px;font-size:15px;line-height:1.5}
+.board-sim{margin-top:16px}
+.board-values{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0 2px}
+.board-values span{display:grid;justify-items:center;gap:6px;overflow-wrap:anywhere;max-width:100%}
+.board-values i{background:#ffb608;width:21px;height:21px;border-radius:50%;box-shadow:0 0 8px #efaa14a6,inset 0 -3px #ed990a}
+@media(max-width:580px){main.practice-home{padding:82px 14px 26px}.practice-choice[data-lang=arduino]{grid-template-columns:45px 1fr auto;gap:5px 10px;padding:9px 13px}.practice-choice[data-lang=arduino] strong{font-size:17px}.practice-choice[data-lang=arduino] .practice-count{font-size:12px}}
+.board-tutor{background:#eefafa;border-radius:16px;padding:15px 17px;color:#156269}
+.board-tutor svg{margin:9px 0}.board-tutor p{font-size:15px;margin:5px 0}.board-tutor input{width:100%;accent-color:#009ca4;height:25px}
+.board-state{background:#ffdd64;padding:4px 12px;border-radius:10px;font-size:14px;color:#735600}
+.board-state.off{background:#ccdede;color:#40575a}.board-tutor pre{margin:12px 0 0;font-size:15px;padding:13px}
+.banner h1{font-size:clamp(20px,1.8vw,24px);overflow-wrap:anywhere}
+@media(max-height:600px) and (min-width:581px){.practice-picker{width:min(100%,340px)}.practice-choice[data-lang=arduino]{min-height:66px;padding:5px 14px;grid-template-columns:42px 1fr auto}.practice-grid{gap:13px}main.practice-home{padding-block:10px 20px}.practice-choice[data-lang=arduino] strong{font-size:18px}}

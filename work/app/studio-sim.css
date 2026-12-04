@@ -1,0 +1,95 @@
+/* Shared workspace finishes. Circuit coordinates and device colours stay native. */
+.sim-shell,.pi-shell,.os-lab {
+  --tool-line:#dfe5ed;
+  --tool-ink:#162541;
+  --tool-slate:#56667e;
+  --tool-mint:#087c70;
+  --tool-glow:#e7f8f3;
+  --tool-code:#12213b;
+  --tool-mono:"DejaVu Sans Mono",Consolas,K,monospace;
+  color:var(--tool-ink);
+}
+.sim-shell .wire-header,.pi-shell .pi-head {border-bottom:1px solid var(--tool-line)}
+.sim-shell .wire-header h1,.pi-shell .pi-head h1,.os-lab h1 {letter-spacing:-.035em}
+.sim-shell .wire-header .btn,.pi-shell .pi-head .btn {margin-bottom:0;box-shadow:none}
+.sim-shell .wire-header .btn:disabled,.pi-shell .pi-head .btn:disabled {background:#e9edf3;color:#8491a4;border:1px solid #dfe5ed}
+.sim-shell .bb-options select,.pi-shell .pi-tools select {
+  background-color:#fff;color:var(--tool-ink);border:1px solid #d2dbe6;
+  border-radius:9px;font-size:15px;font-weight:700;box-shadow:0 1px 2px #16254108;
+}
+.sim-shell .bb-options #sim-board {color:var(--tool-mint)}
+.sim-shell .bb-options select:focus-visible,.pi-shell select:focus-visible {outline:2px solid #4dbca9;outline-offset:2px}
+.sim-shell .bb-options .sim-clock,.pi-shell #pi-status {color:var(--tool-slate);font-size:14px}
+.sim-shell .bb-options .sim-clock span {border-left:1px solid #ced8e3}
+.sim-shell #sim-time,.pi-shell #pi-time,.sim-shell #bb-zoom {font:600 13px/1.5 var(--tool-mono);letter-spacing:-.04em}
+.pi-shell #pi-time {border:1px solid var(--tool-line);background:#fff;border-radius:8px;color:var(--tool-slate)}
+.sim-shell .sim-clock .live {background:#0da78e;box-shadow:0 0 0 4px #d4f6ed}
+.sim-shell .bb-area,.sim-shell .bb-sidebar,.pi-shell .pi-grid section,.os-lab .os-menu,.os-lab .os-layout section {
+  background:#fff;border:1px solid var(--tool-line);border-radius:14px;box-shadow:0 3px 10px #233f6010;
+}
+.sim-shell .bb-tools,.sim-shell .bb-strip,.sim-shell .module-row,.sim-shell .sim-terminal {border-color:var(--tool-line)}
+.sim-shell .bb-stage {background:radial-gradient(circle,#c9d5e1 1px,transparent 1.2px) 0 0/18px 18px,#eff4f8}
+.sim-shell .bb-group button {border-radius:7px}
+.sim-shell .bb-group button:not(:disabled) {color:#465a73}
+.sim-shell .bb-group button:not(:disabled):hover {background:#edf2f8}
+.sim-shell #bb-erase[aria-pressed=true],.sim-shell #bb-delete:not(:disabled):hover {color:#b52f42;background:#ffebee;border-color:#eeaeba}
+.sim-shell #bb-colors button {box-shadow:inset 0 0 0 1px #15284612}
+.sim-shell #bb-float {background:var(--tool-code);color:#fff;box-shadow:0 3px 10px #14213d29}
+.sim-shell .bb-strip,.sim-shell .tray-note,.pi-shell .pi-grid p,.os-lab p {color:var(--tool-slate);font-size:14px}
+.sim-shell .bb-strip button.warn {color:#9d5500}
+.sim-shell .bb-tabs {background:#edf1f6;border-radius:10px}
+.sim-shell .bb-tabs button {color:var(--tool-slate);font-size:15px;border-radius:7px}
+.sim-shell .bb-tabs [aria-pressed=true] {color:var(--tool-mint);background:#fff;box-shadow:0 1px 3px #192e481f}
+.sim-shell .bb-tray button {border-radius:10px;border:1px solid var(--tool-line);box-shadow:none;color:#384c65}
+.sim-shell .bb-tray button.placed {border-color:#a9dbd0;background:#eef9f6;color:#095e54}
+.sim-shell .bb-tray button:hover {border-color:#6bb9aa;background:var(--tool-glow)}
+.sim-shell .bb-tray .placed:after {background:var(--tool-mint)}
+.sim-shell .bb-sidebar .sim-terminal {border-top-width:1px}
+.sim-shell .sim-edit,.sim-shell .sim-edit textarea,.pi-shell #pi-code,.os-lab .os-screen {
+  background:var(--tool-code);color:#e0eefb;caret-color:#72f5cc;
+  font-family:var(--tool-mono);font-weight:400;letter-spacing:0;
+}
+.sim-shell .sim-edit,.pi-shell #pi-code,.os-lab .os-screen {border:1px solid #182a48;border-radius:11px}
+.sim-shell .sim-edit>.spread {background:#1e3353;color:#f0f7ff}
+.sim-shell .sim-edit small {color:#8ce2ca}
+.sim-shell .sim-edit textarea:focus-visible,.pi-shell #pi-code:focus-visible {outline:2px solid #41baa4;outline-offset:-2px}
+.sim-shell .sim-terminal pre,.pi-shell #pi-log {
+  background:#f2f6fa;color:#254060;border:1px solid #e3eaf1;border-radius:9px;
+  font-family:var(--tool-mono);font-weight:400;
+}
+.sim-shell .sim-terminal pre:empty:before {color:#64768d}
+.sim-shell .sim-slider b,.sim-shell .sim-switch,.pi-shell .pi-inputs button {color:var(--tool-mint)}
+.sim-shell .sim-slider input,.sim-shell #sim-audio,.pi-shell #sim-audio {accent-color:var(--tool-mint)}
+.sim-shell .sim-switch,.pi-shell .pi-inputs button {box-shadow:none;border-radius:9px;border:1px solid #cedae6;background:#f8fafd;color:#38506b}
+.sim-shell .sim-switch[aria-pressed=true],.pi-shell .pi-inputs button[aria-pressed=true] {box-shadow:none;border-color:#87c7b9;background:var(--tool-glow);color:var(--tool-mint)}
+.pi-shell .pi-inputs button[aria-pressed=true] b {color:var(--tool-mint)}
+.pi-shell .pi-outputs>div {border-radius:10px;background:#f3f6fa;box-shadow:inset 0 0 0 1px #e6edf4}
+.pi-shell .pi-outputs>div.glow {background:#eef9f6;box-shadow:inset 0 0 0 1px #b7e2da}
+.pi-shell .pi-outputs small {color:var(--tool-slate);font:600 12px/1.5 var(--tool-mono)}
+.pi-shell .pi-outputs b,.pi-shell .pi-inputs b,.pi-shell .pi-grid small {color:var(--tool-slate)}
+.pi-shell .pi-right>div:first-child h2 {font:700 16px/1.5 var(--tool-mono)}
+.pi-shell #pi-saved {color:var(--tool-mint)}
+.os-lab .os-menu button {font-size:15px;color:#52647b;border-radius:8px;border:1px solid transparent}
+.os-lab .os-menu button:hover {background:#f2f6fa}
+.os-lab .os-menu button.active {background:var(--tool-glow);color:#096c62;border-color:#c4e8e1}
+.os-lab .os-screen {box-shadow:0 2px 4px #1423390d}
+.os-lab .os-screen pre {background:transparent;border:0;color:inherit;font:inherit;line-height:1.65;letter-spacing:0}
+.os-lab .os-screen form {border-color:#334869}
+.os-lab .os-screen label {color:#81e8cb}
+.os-lab .os-screen input {font:inherit;border-radius:5px}
+.os-lab .os-screen input:focus {background:#1a2c49}
+.os-lab .os-screen button {font:800 14px N,K,sans-serif;background:#75e2c3;color:#113840;border-radius:7px}
+.os-lab .os-screen button:hover {background:#95f4d9}
+.os-lab summary {color:var(--tool-mint)}
+.os-lab .os-layout h2,.os-lab .os-layout h3,.pi-shell .pi-grid h2 {letter-spacing:-.025em}
+@media(max-width:1080px) {
+  .sim-shell .bb-options select,.sim-shell .bb-options .sim-clock,.sim-shell .bb-strip {font-size:13px}
+}
+@media(max-width:860px) {
+  .sim-shell .wire-header {height:auto;min-height:76px;flex-wrap:wrap;padding-block:10px}
+  .sim-shell .wire-header .row,.pi-shell .pi-head .row,.pi-shell .pi-tools .row,.sim-shell .bb-options>.row:first-child {flex-wrap:wrap}
+}
+.os-lab .meter {height:7px;background:#e5edf2}
+.os-lab .meter i {background:var(--tool-mint)}
+.os-lab .meter i:before {display:none}
+.os-lab .tag {color:var(--tool-mint)}

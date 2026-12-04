@@ -1,0 +1,65 @@
+main.practice-home{
+ display:grid;
+ grid-template-columns:minmax(0,1fr);
+ align-content:center;
+ min-height:100vh;
+ padding:30px 24px 40px;
+}
+.practice-picker{
+ width:min(100%,620px,max(388px,calc(100vh - 202px)));
+ margin:0 auto;
+ text-align:center;
+}
+.practice-picker h1{font-size:clamp(28px,4vh,36px);line-height:1.25}
+.practice-picker p{color:#777;font-size:18px;margin:7px 0 clamp(19px,3.7vh,34px)}
+.practice-grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:clamp(16px,3vh,27px);
+}
+.practice-choice{
+ width:100%;
+ aspect-ratio:1;
+ border:2px solid #dedfe1;
+ border-radius:24px;
+ box-shadow:0 5px #dedfe1;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ margin-bottom:3px;
+ transition:background-color .15s,box-shadow .15s,border-color .15s,transform .15s;
+}
+.practice-choice:hover,.practice-choice:focus-visible{
+ filter:none;
+ background:#edf9ff;
+ border-color:#83d7ff;
+ box-shadow:0 5px #83d7ff;
+ transform:translateY(-2px);
+}
+.practice-choice:active:not(:disabled){box-shadow:0 1px #83d7ff;transform:translateY(4px)}
+.practice-choice svg{width:31%;height:auto;max-width:90px}
+.practice-choice strong{font-size:clamp(20px,3.3vh,28px);margin-top:5%;line-height:1.25}
+.practice-count{font-size:clamp(13px,1.9vh,16px);color:#777;margin-top:2%;font-weight:800}
+.practice-choice .meter{width:66%;margin-top:5%;height:clamp(9px,1.45vh,13px)}
+.practice-return{justify-self:start}
+.practice-tasks .spread h1{font-size:clamp(22px,2.2vw,29px);gap:10px}
+.practice-tasks .spread .tag{white-space:nowrap}
+.practice-tasks h2{margin-top:8px}
+@media(max-width:580px){
+ main.practice-home{padding:82px 16px 30px}
+ .practice-picker{width:min(100%,calc(100vh - 222px));min-width:min(100%,280px)}
+ .practice-choice{border-radius:18px}
+ .practice-choice strong{font-size:clamp(17px,5vw,23px)}
+ .practice-count{font-size:13px}
+ .practice-grid{gap:15px}
+}
+@media(min-width:581px) and (max-height:580px){
+ main.practice-home{padding:12px 18px 18px}
+ .practice-picker{width:min(100%,max(314px,calc(100vh - 130px)))}
+ .practice-picker h1{font-size:25px}
+ .practice-picker p{margin:3px 0 13px;font-size:16px}
+ .practice-grid{gap:14px}
+ .practice-choice{border-radius:18px}
+ .practice-choice strong{font-size:19px}
+}

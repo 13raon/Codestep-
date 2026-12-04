@@ -1,0 +1,39 @@
+button.scope38-open,.scope38 button,.scope38 select{display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;min-width:0;margin:0;border-radius:8px;padding:7px 11px;box-shadow:none;border:1px solid #cad9e3;background:#fff;color:#25485e;font:650 13px/1.4 K,sans-serif;cursor:pointer}
+button.scope38-open:hover,.scope38 button:not(:disabled):hover,.scope38 select:hover{background:#eaf6f4;border-color:#a0ccc7}
+button.scope38-open svg{color:#0d8071}
+dialog:has(.scope38){width:min(880px,96vw);max-height:93vh;overflow:auto}
+dialog:has(.scope38) .dialogbody{margin-top:12px}
+.scope38{font:500 14px/1.5 K,sans-serif;color:#203b53;--a38:#15796c;--b38:#4e5aaa;text-align:left}
+.scope38 button:disabled,.scope38 input:disabled{opacity:.52;cursor:default}
+.scope38-bar,.scope38-bar>div,.scope38-stat>div,.scope38-stat label,.scope38-track,.scope38-input{display:flex;align-items:center;gap:8px;min-width:0}
+.scope38-bar,.scope38-bar>div,.scope38-stat>div{justify-content:space-between;flex-wrap:wrap}
+.scope38-bar small,.scope38-stat small{font-size:13px;color:#536c80}
+.scope38-cards,.scope38-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,268px),1fr));gap:10px;margin:12px 0}
+.scope38-stat{background:#f0f8f6;border:1px solid #d4e9e4;border-radius:12px;min-width:0;padding:11px 14px;--signal38:var(--a38)}
+.scope38-stat+.scope38-stat{background:#f4f5fc;border-color:#e0e3f7;--signal38:var(--b38)}
+.scope38-stat label span{font:bold 13px/23px monospace;text-align:center;background:var(--signal38);color:white;width:23px;border-radius:7px}
+.scope38-stat select{background:transparent;border:0;padding:3px 1px;font-size:14px;color:var(--signal38)}
+.scope38-stat strong{font-size:20px;line-height:1.4;color:var(--signal38);font-variant-numeric:tabular-nums}
+.scope38-stat small{display:block;margin-top:6px}
+.scope38-plot{position:relative;background:#11283d;border:1px solid #253e54;border-radius:13px;padding:10px;overflow:hidden}
+.scope38-plot svg{display:block;width:100%;height:auto;cursor:crosshair}
+.scope38-grid path{stroke:#324d63;stroke-width:1}
+.scope38-grid text{fill:#bdd0de;font:12px/1.5 monospace}
+.scope38-grid .scope38-mid{stroke-dasharray:3 4}
+.scope38-grid .scope38-cursor{stroke:#b7cddd;stroke-dasharray:4 4}
+.scope38-series0{color:#65e6c7}
+.scope38-series1{color:#adb6ff}
+.scope38-plot g:not(.scope38-grid) path{stroke:currentColor;stroke-width:2.3;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.scope38-plot g:not(.scope38-grid) text,.scope38-plot circle{fill:currentColor;font:bold 14px monospace}
+.scope38-plot circle{stroke:#122a3d;stroke-width:1.5}
+.scope38-empty:not([hidden]){position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center;background:#11283dd9;color:white}
+.scope38-track{padding:13px 0 4px;gap:12px;font-size:13px;font-weight:650}
+.scope38 input[type=range]{min-width:0;flex:1;width:80px;accent-color:#087767;cursor:pointer}
+.scope38 output{min-width:58px;text-align:right;font:600 13px/1.6 monospace}
+.scope38-help,.scope38-note{color:#536c80;font-size:13px}
+.scope38-inputs{grid-template-columns:repeat(auto-fit,minmax(min(100%,238px),1fr))}
+.scope38-input{padding:9px 12px;justify-content:space-between;background:#f5f8fa;border-radius:9px;color:#304963;font-size:13px;font-weight:650}
+.scope38-input button{min-width:70px;padding:6px 13px}
+.scope38-input button[aria-pressed=true],.scope38-input button[aria-pressed=true]:hover{background:#08695f;color:white;border-color:#08695f}
+.scope38-note{border-top:1px solid #dce6ea;padding-top:10px;font-size:12px}
+@media(max-width:720px){dialog:has(.scope38){padding:16px}.scope38-stat{padding:9px}.scope38-stat strong{font-size:16px}.scope38-plot{padding:6px}.scope38-grid text{font-size:14px}.scope38-bar>div{gap:5px}.scope38 select,.scope38 button{padding:6px 8px}}

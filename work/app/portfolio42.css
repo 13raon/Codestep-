@@ -1,0 +1,58 @@
+.nav[aria-label="포트폴리오"]{--symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M8 7V5q0-2 2-2h4q2 0 2 2v2M4 7h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V9q0-2 2-2ZM2 11q10 5 20 0M12 12v4'/%3E%3C/svg%3E")}
+main.practice-home:has(#folio42){display:block;padding-inline:clamp(18px,3vw,48px)}
+main.practice-home:has(#folio42) .middle{max-width:1140px;width:100%;margin:auto}
+#folio42{color:var(--ink);text-align:left;line-height:1.55;overflow-wrap:anywhere;padding:10px 0 40px}
+.head42,.cap42,.actions42,.move42,.links42,.history42{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head42{margin:0 0 25px;gap:18px}
+.head42 h1{font-size:30px;letter-spacing:-.05em}
+#folio42 p,#browse42 p{font-size:14px;color:#58685e;word-break:keep-all;line-height:1.65;margin:5px 0 0}
+#folio42 small{font-weight:500;color:#63736a;font-size:13px}
+#folio42 button{font-size:14px;color:var(--pine);border-radius:9px;line-height:1.45}
+#folio42 button:disabled{opacity:.5;cursor:default}
+#folio42 .actions42 button{padding:11px 16px;background:#fffefa;border:1px solid #b9cabc;display:flex;align-items:center;gap:8px}
+#folio42 .actions42 .solid42{color:white;background:var(--pine);border-color:var(--pine)}
+#folio42 .actions42 button:hover:enabled{box-shadow:0 0 0 2px #86af9777}
+.layout42{display:grid;grid-template-columns:minmax(320px,0.83fr) minmax(395px,1.17fr);align-items:start;gap:clamp(16px,2.2vw,32px)}
+.library42,.sheet42{border-radius:16px;border:1px solid var(--line);padding:clamp(18px,2vw,28px);background:#fffefa;min-width:0}
+.cap42 h2{font-size:18px;letter-spacing:-.035em;line-height:1.35}
+.cap42>span,#count42{color:var(--pine);background:#e4efe4;border-radius:7px;padding:4px 9px;font-size:13px;font-weight:700;vertical-align:middle}
+.controls42,.pair42{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) auto;margin:17px 0}
+.pair42{grid-template-columns:1.4fr 1fr}
+.sheet42 label{font-size:14px;font-weight:700}
+#folio42 input:not([type=checkbox]),#folio42 select,#folio42 textarea,#path42{font:400 14px/1.5 var(--font);color:var(--ink);min-width:0;width:100%;display:block;background:#fff;border:1px solid #cfd6cc;border-radius:8px;padding:10px 12px;resize:vertical}
+.sheet42 :is(input:not([type=checkbox]),textarea){margin:7px 0 0}
+#folio42 input[type=checkbox]{accent-color:var(--pine);width:17px;height:17px;flex:none;margin:3px 0 0;cursor:pointer}
+#libraryList42{display:grid;gap:9px;max-height:55vh;overflow:auto;scrollbar-width:thin}
+.pick42{position:relative;display:flex;align-items:flex-start;gap:12px;padding:15px;border:1px solid #e0e2da;border-radius:11px;cursor:pointer}
+.pick42:hover{background:#f6f7f0}
+.pick42:has(:checked){background:#ecf5e9;border-color:#94b49a}
+.pick42 span{display:grid;gap:4px;min-width:0}
+.pick42 strong{line-height:1.45;font-size:16px;word-break:keep-all}
+.pick42:focus-within{outline:2px solid #749879;outline-offset:-3px}
+#folio42 .hint42{font-size:13px;margin-top:16px}
+.empty42{text-align:center;padding:18px 10px}
+.empty42 h3{font-size:17px;margin:6px 0}
+.links42{justify-content:flex-start;gap:16px;border-top:1px solid var(--line);padding-top:16px;margin-top:17px}
+#folio42 .links42 button,#folio42 #help42{font-size:13px;padding:4px 0}
+.links42 button:hover,#help42:hover{text-decoration:underline}
+.picksHead42{margin:24px 0 15px;padding-top:20px;border-top:1px solid var(--line)}
+#folio42 .blank42{padding:24px 14px;border:1px dashed #c8d1c3;text-align:center;border-radius:11px}
+.item42{background:#f6f6ef;border:1px solid #e6e7df;border-radius:11px;padding:15px;margin:10px 0}
+.item42 .cap42{flex-wrap:nowrap}
+.item42 strong{font-size:16px;word-break:keep-all}
+.item42 strong span{font:600 13px monospace;color:var(--pine);padding-right:6px}
+.item42>small{display:block;margin:6px 0 10px}
+.move42{flex:none;gap:5px}
+#folio42 .move42 button{background:white;border:1px solid var(--line);width:30px;height:30px;font-size:17px;line-height:1}
+#folio42 .move42 button:hover:enabled{background:#dceadd}
+.history42{margin:17px 0 20px;justify-content:flex-start;flex-wrap:nowrap;align-items:flex-start;cursor:pointer}
+.fine42{background:#fff3d7;border-radius:11px;padding:15px 18px;font-size:14px}
+#folio42 .fine42 p{font-size:13px;margin:4px 0}
+#notice42:not(:empty){border-radius:10px;margin:0 0 18px;background:#e2f0df;padding:14px 18px;font-size:14px;white-space:pre-wrap}
+#notice42.err42:not(:empty){color:#972f2c;background:#ffebe7}
+#modal:has(#browse42){width:min(890px,94vw)}
+#path42{margin:15px 0 12px;text-overflow:ellipsis}
+#raw42{max-height:52vh;min-height:180px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#20362f;color:#f9f8ed;font:14px/1.75 'DejaVu Sans Mono',monospace;letter-spacing:0;padding:20px}
+.steps42 p{margin:14px 0}
+@media(max-width:900px){.layout42{grid-template-columns:minmax(0,1fr)}#libraryList42{max-height:340px}.head42{margin-bottom:18px}}
+@media(max-width:580px){.pair42,.controls42{grid-template-columns:minmax(0,1fr)}.head42 h1{font-size:25px}#folio42 .actions42 button{padding:10px}.item42 .cap42{flex-wrap:wrap}}

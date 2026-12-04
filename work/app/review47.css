@@ -1,0 +1,46 @@
+.nav[aria-label="PR 실습"]{--symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='black' stroke-linejoin='round' stroke-linecap='round' stroke-width='1.8'%3E%3Ccircle cx='6' cy='5' r='2'/%3E%3Ccircle cx='6' cy='19' r='2'/%3E%3Ccircle cx='18' cy='19' r='2'/%3E%3Cpath d='M6 7v10m12 0V9a4 4 0 0 0-4-4h-3m3-3-3 3 3 3'/%3E%3C/g%3E%3C/svg%3E")}
+main.practice-home:has(#pr47){display:block;padding-inline:clamp(14px,3vw,44px)}
+main.practice-home:has(#pr47) .middle{width:100%;max-width:1100px;margin:auto}
+#pr47{padding:6px 0 50px;color:var(--ink);text-align:left;font:15px/1.6 var(--font);word-break:keep-all;overflow-wrap:anywhere}
+#pr47 h1{font-size:clamp(24px,2.6vw,32px);letter-spacing:-.045em;margin:9px 0 0}
+#pr47 h2{font-size:18px;margin:0 0 10px}
+#pr47 h3{margin:14px 0 6px;font-size:17px}
+#pr47 p{color:#54655b;margin:4px 0 12px;white-space:pre-wrap}
+#pr47 small,.local47{font-size:13px;color:var(--muted);display:block}
+.prProgress47{min-width:146px;color:var(--pine)}
+.prProgress47 .meter{height:7px;margin-top:7px}
+.prRow47,.prFiles47{display:flex;align-items:center;gap:9px;justify-content:space-between;flex-wrap:wrap}
+.prGuide47{background:#e4f1e7;color:var(--deep);padding:14px 19px;border-radius:12px;margin:14px 0 18px}
+#prCards47,.compose47,.votes47,.prStages47{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+#prCards47>button,.box47{background:#fffefa;color:var(--ink);font:inherit;text-align:left;border:1px solid var(--line);border-radius:15px;padding:clamp(14px,1.6vw,23px)}
+#prCards47>button{display:flex;flex-direction:column;align-items:stretch}
+#prCards47>button strong{margin-top:13px;font-size:20px;letter-spacing:-.03em}
+#prCards47>button p{font-size:14px;flex:1}
+#prCards47 .prRow47:last-child{font-size:14px;color:var(--pine);margin-top:6px}
+#prCards47 code,#line47,.box47>code{background:#edf1ea;border-radius:6px;padding:4px 8px;color:var(--deep);font:13px/1.5 monospace;letter-spacing:0;white-space:pre-wrap;word-break:break-word}
+#line47{display:block;padding:10px 14px}
+#pr47 .prBtn47,#pr47 select,.prFiles47 button,#pr47 [data-prop]{font:600 14px/1.5 var(--font);padding:9px 14px;border-radius:9px;color:var(--pine);background:#fffefa;border:1px solid #c4d2c8;max-width:100%}
+#pr47 .primary47,.prFiles47 [aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}
+#pr47 button:hover,.option47:hover{border-color:var(--pine);box-shadow:var(--shadow)}
+.prStages47{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:19px 0}
+.prStages47 span{border-bottom:3px solid var(--line);color:var(--muted);padding:7px 1px;font-size:14px;font-weight:600}
+.prStages47 .now47{color:var(--pine);border-color:var(--pine)}
+.prStages47 .past47{color:var(--pine);border-color:#95b8a1}
+#pr47 select{margin:5px 8px 5px 0;display:block}
+#pr47 label{max-width:100%}
+.prFiles47{justify-content:start;margin:14px 0 0}
+.prFiles47 button{padding:6px 13px}
+#patch47 [role=button]{cursor:pointer}
+#patch47 [role=button]:is(:hover,:focus-visible,[aria-pressed=true]){background:#ccecd5;outline:2px solid var(--pine);outline-offset:-2px}
+#pr47 summary{color:var(--pine);font-weight:650;cursor:pointer}
+#pr47 details{margin:12px 0}
+.option47{display:flex;align-items:center;gap:10px;cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:12px;margin:7px 0;background:#fff}
+.option47:has(:checked){background:var(--leaf);border-color:var(--pine)}
+.option47 input{accent-color:var(--pine);height:17px;width:17px;margin:0;flex:none}
+#msg47{color:#984023;font-weight:600;margin:12px 0}
+.field47{display:grid;gap:6px;margin-top:12px;font-weight:650}
+#pr47 [data-prop]{width:100%;font-weight:400;color:var(--ink);resize:vertical;background:#fff;line-height:1.6}
+.votes47{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+#preview47{margin:10px 0 16px;border-top:1px solid var(--line)}
+@media(max-width:850px){#prCards47,.compose47,.votes47{grid-template-columns:minmax(0,1fr)}.votes47{gap:0}.prStages47 span{font-size:13px}.prStages47{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nav[aria-label="GitHub 연동"]{--symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8'%3E%3Ccircle cx='6' cy='5' r='2.5'/%3E%3Ccircle cx='18' cy='5' r='2.5'/%3E%3Ccircle cx='6' cy='19' r='2.5'/%3E%3Cpath d='M6 7v9m0 0c0-6 12-1 12-9'/%3E%3C/svg%3E")}
