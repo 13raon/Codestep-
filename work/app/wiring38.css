@@ -1,0 +1,13 @@
+#w38{font-size:14px;text-align:left;line-height:1.6;overflow-wrap:anywhere}
+#w38 .w38summary{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+#w38 .w38summary span{background:var(--wbg);color:var(--wink);border-radius:8px;padding:5px 10px;font-weight:700}
+.w38error{--wink:#9c303a;--wbg:#ffebee;--wline:#dc4555}
+.w38warn{--wink:#835113;--wbg:#fff3db;--wline:#e9a635}
+.w38ok{--wink:#086756;--wbg:#def6ef;--wline:#28aa8d}
+#w38 .w38row{padding:10px 13px;margin-bottom:11px;border-radius:5px 10px 10px 5px;background:#f7f9fb;border-left:4px solid var(--wline)}
+#w38 .w38row b{color:var(--wink);font-size:15px}
+#w38 .w38row p{color:#3f5769;font-size:14px;margin:4px 0 7px}
+#w38 .w38row div{display:flex;gap:7px;flex-wrap:wrap}
+#w38 button{background:white;padding:6px 10px;border-radius:7px;border:1px solid #c1d6df;font-size:13px;color:#22516c;cursor:pointer}
+#w38 button:hover{background:#e9f4f8}
+#w38 small{color:#526879;line-height:1.55;font-size:13px}

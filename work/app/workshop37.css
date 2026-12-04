@@ -1,0 +1,72 @@
+.nav[aria-label="프로젝트 작업실"]{--symbol:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round' d='M2 6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z M6 10l3 3-3 3m5 0h6'/%3E%3C/svg%3E")}
+main.practice-home:has(#work37){display:block;padding-inline:clamp(16px,2.8vw,46px)}
+main.practice-home:has(#work37) .middle{max-width:1390px;width:100%;margin:0 auto}
+#work37{min-width:0;color:#1b3348;font-size:14px;line-height:1.5;text-align:left;word-break:normal}
+.wtop37,.wrow37,.wbar37,.wlabel37,.wfoot37,.wfileopts37,#files37 button{display:flex;align-items:center;gap:9px;justify-content:space-between}
+.wtop37,.wrow37,.wbar37{flex-wrap:wrap}
+.wrow37{justify-content:flex-start;min-width:0}
+.wtop37 h1{margin:0 0 4px;font-size:clamp(22px,2vw,30px);color:#182f44;letter-spacing:-1px}
+.wtop37 span{color:#5b7285;font-size:14px}
+.wbar37{margin:18px 0 14px}
+.wbtn37,#work37 select,#form37 select,#form37 input,#stdin37{border:1px solid #cad7e3;background:#fff;color:#284960;border-radius:9px;padding:9px 13px;font:650 14px/1.4 K,sans-serif;box-shadow:none;min-width:0}
+#work37 select{max-width:min(370px,55vw);color:#173750}
+.wbtn37{cursor:pointer;white-space:nowrap}
+.wbtn37:hover{background:#ebf5f5;border-color:#8fbcb7}
+.wbtn37.solid37{background:#096f61;color:white;border-color:#096f61}
+.wbtn37.solid37:hover{background:#045849}
+.wbtn37.debug37{background:#e5f6f1;color:#006350;border-color:#addbd0}
+.wbtn37.delete37{background:#ae3440;color:white}
+#work37 button:disabled{opacity:.5;cursor:default}
+.wgrid37{display:grid;grid-template-columns:clamp(180px,18vw,255px) minmax(0,1fr);gap:16px;align-items:start}
+.wside37,.wmain37{display:flex;flex-direction:column;min-width:0;gap:14px}
+.wpanel37{background:white;border:1px solid #d6e1e9;border-radius:13px;padding:15px;min-width:0;overflow:hidden}
+.wlabel37,#inspect37 strong,#stdin37+label,.winput37 label{font-weight:750;color:#244055}
+.wlabel37 button,#files37 button,.wfileopts37 .wbtn37,#inspect37 .wbtn37{font-size:13px;border:0;padding:5px 8px;border-radius:7px;color:#22675f;background:#eff7f6;cursor:pointer;box-shadow:none}
+.wside37 .wlabel37 button{font-size:19px;line-height:1.2;padding:2px 6px}
+#files37{margin:12px -6px 8px;max-height:240px;overflow:auto}
+#files37 button{width:100%;background:white;color:#465c70;text-align:left;padding:9px 10px;gap:5px}
+#files37 button span{font:500 13px/1.5 monospace;overflow-wrap:anywhere}
+#files37 button small{font-size:11px;flex:none;color:#087861}
+#files37 button.selected37,#files37 button:hover{background:#def4ee;color:#066553}
+#files37 button.selected37 span{font-weight:bold}
+.wfileopts37{justify-content:flex-start;gap:5px;border-top:1px solid #e3ebef;padding-top:9px}
+.wfileopts37 .wbtn37{background:none;color:#526779;padding:4px}
+.wfileopts37 .wbtn37:hover{background:#eff6f6}
+#stdin37{margin-top:8px;width:100%;height:76px;resize:vertical;display:block;background:#f6f9fb;padding:10px;font:14px/1.5 monospace}
+#inspect37 p{margin:6px 0;font-size:13px;line-height:1.6;color:#5a7082}
+#inspect37{overflow-wrap:anywhere}
+#inspect37 dl{font:13px/1.6 monospace;margin:8px 0 12px;max-height:172px;overflow:auto}
+#inspect37 dt{color:#047567}#inspect37 dd{margin:0 0 5px;white-space:pre-wrap}
+#inspect37 details{font-size:13px;margin-bottom:12px}
+.wpoints37{display:flex;gap:4px;flex-wrap:wrap;margin-top:7px;max-height:146px;overflow:auto}
+#inspect37 .wbtn37{color:#854252;background:#fff1ef;white-space:normal;text-align:left}
+#inspect37 .wbtn37:before{content:"● ";color:#d84650}
+.wcode37{padding:0}
+.wcode37 .wlabel37{padding:10px 16px;border-bottom:1px solid #dbe5ec;min-height:47px}
+#filename37{font:700 14px/1.5 monospace;overflow-wrap:anywhere}
+.weditor37{display:flex;height:clamp(230px,calc(100vh - 530px),650px);min-width:0}
+#gutter37{position:relative;width:62px;flex:none;background:#f4f7fa;border-right:1px solid #e3ebf1;overflow:hidden}
+#gutter37 button{display:block;position:absolute;width:100%;height:24px;font:13px/24px monospace;background:none;color:#64798b;text-align:right;padding:0 9px 0 0;border:0;border-radius:0;box-shadow:none;cursor:pointer}
+#gutter37 button:not(:disabled):hover,#gutter37 button.here37{background:#ffedbb;color:#473315}
+#gutter37 button[aria-pressed=true]:before{content:"";width:9px;height:9px;background:#dc4256;border-radius:50%;position:absolute;left:5px;top:7px}
+#source37{display:block;min-width:0;flex:1;width:100%;height:100%;margin:0;border:0;resize:none;box-shadow:none;border-radius:0;padding:12px 16px;background:white linear-gradient(#fff3cf,#fff3cf) no-repeat 0 -28px/100% 24px;color:#19394e;caret-color:#008773;font:15px/24px Consolas,'DejaVu Sans Mono',monospace;letter-spacing:normal;white-space:pre;overflow:auto;tab-size:4;outline:none}
+#source37:focus{box-shadow:inset 0 0 0 2px #c6ede3}
+.wfoot37{padding:7px 16px;color:#617486;font-size:12px;border-top:1px solid #e2ebf0}
+#status37{color:#097261}
+#debugbar37:empty{display:none}
+#debugbar37>div{background:#fff6df;border-radius:10px;padding:9px 12px;color:#725219}
+#debugbar37 b{margin-right:auto;overflow-wrap:anywhere}
+#debugbar37 button{font-size:13px;padding:6px 10px}
+#form37 label{display:grid;gap:7px;text-align:left;margin:12px 0}
+#form37 .wrow37{justify-content:flex-end;margin-top:20px}
+#form37 p,#guide37 p{font-size:14px;line-height:1.65;color:#49647a}
+#guide37 h3{font-size:16px;margin:15px 0 5px}
+#err37{color:#ac3548;font-size:14px}
+@media(max-width:850px){.wgrid37{gap:10px;grid-template-columns:155px minmax(0,1fr)}.wside37 .wpanel37{padding:10px}.wrow37{gap:5px}.wbtn37{padding-inline:9px}#source37{font-size:13px;padding-inline:9px}#gutter37{width:51px}#gutter37 button{padding-right:4px;font-size:12px}}
+@media(max-width:600px){.wgrid37{display:flex;flex-direction:column}.wside37,.wmain37{width:100%}.wside37{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#inspect37{grid-column:1/-1}}
+/* Keep the current value next to the previous pause for quick comparisons. */
+#inspect37 .diff41{font:600 11px/1.7 var(--font);color:#744816;background:#ffedbb;border-radius:5px;padding:2px 5px}
+#inspect37 dd del{color:#72796d}
+#inspect37 dt{font-weight:700}
+#inspect37 dl{scrollbar-width:thin;max-height:242px}
+#inspect37 summary{cursor:pointer}
