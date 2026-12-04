@@ -8,7 +8,7 @@ How to install on Windows
 How to install on Linux
 - Download the latest CodeStep .deb file, then run `sudo apt install (path to .deb file)` in the terminal.
 
-Languages ​​you can learn in this app
+- Languages ​​you can learn in this app
 
 -C++
 
@@ -20,7 +20,7 @@ Languages ​​you can learn in this app
 
 -TypeScript
 
-Other things
+- Other things
 
 -ESP32
 
