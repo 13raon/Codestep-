@@ -1,41 +1,44 @@
-# Codestep-learn-coding
+# CodeStep
 
-You can learn coding through this program.
+코딩을 처음 배우는 사람을 위한 한국어 데스크톱 학습 앱입니다. 개념을 읽고, 코드가 어떻게 동작할지 예상한 다음, 직접 작성한 프로그램을 테스트합니다. 학습 진도와 XP는 컴퓨터에 저장됩니다.
 
-How to install on Windows
-- Download the CodeStep .exe file and run it.
+**5.1.0** · Linux amd64 · Windows x64
 
-How to install on Linux
-- Download the latest CodeStep .deb file, then run `sudo apt install (path to .deb file)` in the terminal.
+![CodeStep에서 가상 온실의 누락값과 중복 기록을 처리하는 모습](docs/CodeStep-5.1.0-Dashboard.png)
 
-Languages ​​you can learn in this app
+## 설치와 첫 실습
 
-- C++
+이 저장소의 **Releases → v5.1.0**에서 운영체제에 맞는 설치 파일을 받으세요.
 
-- java
+- **Windows**에서는 `CodeStep-5.1.0-Setup-x64.exe`를 실행하고 설치 후 시작 메뉴에서 CodeStep을 엽니다.
+- **Debian·Ubuntu 계열 Linux**에서는 내려받은 파일이 있는 폴더에서 다음 명령을 실행합니다.
 
-- javaScript
+```bash
+sudo apt install ./CodeStep_5.1.0_amd64.deb
+codestep
+```
 
-- python
+**시뮬레이터 → IoT**에서 가상 온실의 처음 12초를 살펴보세요. 7초에 같은 기록이 두 번 나타납니다. 중복 처리를 바꾼 뒤 평균이 어떻게 달라지는지 확인하고, 5초와 10초의 빈 값을 앞뒤 측정값으로 추정해 보세요.
 
-- TypeScript
+## 무엇을 배울 수 있나요?
 
-Other things
+| 영역 | 학습 내용 |
+|---|---|
+| 프로그래밍 | 코딩 기초, C++, Python, Java, JavaScript, TypeScript |
+| 하드웨어 | 전자공학, 아두이노, ESP32, 로봇공학, IoT |
+| 라즈베리파이 | Python과 C++ 제어, 운영체제, 서버 운영 |
+| 개발 실전 | GitHub, 코드 피드백, 오류 수정, 설계와 테스트, 포트폴리오 |
 
-- ESP32
+5.1.0에는 IoT 정규 레슨 350개와 ESP32 정규 레슨 560개가 있습니다. 레벨 테스트로 시작할 유닛을 추천받고 기본 과정을 마치면 심화 학습이 열립니다.
 
-- Arduino
+[신규 유닛 전체 목차](docs/CodeStep-5.1.0-Curriculum.md) · [ESP32 C++ 실습 화면](docs/CodeStep-5.1.0-ESP32.png) · [다음 버전 계획](docs/CodeStep-5.1.0-Roadmap.md)
 
-- Electronic Engineering
+## 실행과 데이터
 
-- Robotics
+일반 레슨과 가상 실습은 오프라인으로 사용할 수 있습니다. GitHub 검색과 연동에는 인터넷이 필요합니다. 코드 실습은 이 컴퓨터에서 실행되므로 직접 작성했거나 신뢰하는 코드만 실행하세요. 업데이트 전에 설정에서 학습 기록을 백업할 수 있습니다.
 
-- Raspberry Pi
+## 개발자 안내
 
-- How to use GitHub
+[빌드 방법과 파일 구조](BUILD.md) · [외부 구성 요소 및 라이선스](THIRD_PARTY.md)
 
-Other items will be added later.
-
-Use this program to learn coding and create your own programs.
-
-You can learn many things in this app.
+CodeStep 자체 코드와 학습 콘텐츠에 대한 별도 공개 라이선스는 지정되지 않았습니다. 외부 구성 요소에는 각각의 라이선스가 적용됩니다.
