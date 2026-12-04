@@ -8,19 +8,19 @@ How to install on Linux
 Download the latest CodeStep .deb file, then run `sudo apt install (path to .deb file)` in the terminal.
 
 Languages ​​you can learn in this app
--C++
--java
--javaScript
--python
--TypeScript
+,-C++
+,-java
+,-javaScript
+,-python
+,-TypeScript
 
 Other things
--ESP32
--Arduino
--Electronic Engineering
--Robotics
--Raspberry Pi
--How to use GitHub
+,-ESP32
+,-Arduino
+,-Electronic Engineering
+,-Robotics
+,-Raspberry Pi
+,-How to use GitHub
 
 Other items will be added later.
 
